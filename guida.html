@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><title>Guida ai casi d'uso · Mostre, Musei, Territori</title>
+<link rel="icon" type="image/png" href="marchio/piattaforma.png">
+<style>
+body{margin:0;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;color:#15181d;background:#F4F6F8}
+.top{background:#0B3D6B;color:#fff;padding:14px 24px} .top a{color:#fff}
+main{max-width:980px;margin:0 auto;padding:24px 24px 64px;background:#fff;border:1px solid #d8dee6;border-radius:14px;margin-top:24px;margin-bottom:40px}
+h1{font-size:1.8rem;line-height:1.25} h2{margin-top:2.2em;padding-top:.6em;border-top:1px solid #e3e7ec}
+table{border-collapse:collapse;width:100%;margin:12px 0 20px;font-size:.95rem} th,td{border:1px solid #d8dee6;padding:8px 10px;text-align:left;vertical-align:top} th{background:#f3f6f9}
+a{color:#0B3D6B} :focus-visible{outline:3px solid #1a73e8;outline-offset:2px}
+@media (max-width:700px){table{display:block;overflow-x:auto}}
+</style></head><body>
+<div class="top"><a href="./">← Torna ai prototipi</a></div>
+<main>
+<h1>Guida ai casi d'uso dei prototipi</h1>
+<p>2 dicembre 2026 · Marco Barbonese · Versione modificabile: https://claude.ai/artifact/TM5nJz2Ub2dXuYhdTLSVNr</p>
+<h2>Prima di cominciare</h2>
+<p>I due prototipi sono l'app vera in versione web: si usano come sul telefono, ma alcune cose che il telefono farebbe da solo (posizione, beacon, fotocamera, allarme) si simulano con i <strong>tasti neri</strong> del prototipo.</p>
+<p><strong>Come aprirli</strong></p>
+<ol>
+<li>Apri la <strong>pagina di presentazione</strong> (collegamento riservato) oppure, sul Mac, la pagina di avvio con <em>Avvia prototipi.command</em> (localhost:8080).</li>
+<li>Per ogni cliente ci sono l'<strong>app</strong> e l'<strong>area di gestione</strong>: <strong>Caravaggio a Roma</strong> (mostra diffusa, 9 sedi, 38 opere) e <strong>MIRA · Musei in Rete Milano</strong> (polo di 5 musei, 143 opere).</li>
+<li>Su computer l'app compare dentro un riquadro da telefono. Dal telefono si apre a schermo intero e, se vuoi, si aggiunge alla schermata Home: compare con l'icona del cliente.</li>
+</ol>
+<p><strong>I tasti neri (strumenti del prototipo)</strong></p>
+<p>Sono cerchi neri con icona bianca, separati dall'app: tenendo il dito o il mouse sopra compare il nome. Nell'app vera non ci sono.</p>
+<table>
+<thead>
+<tr>
+<th>Tasto</th>
+<th>Dove</th>
+<th>Cosa fa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Riparti</td>
+<td>Schermate principali, in alto a sinistra</td>
+<td>Torna allo splash: benvenuto, profili, accesso, permessi</td>
+</tr>
+<tr>
+<td>Oggi</td>
+<td>Schermate principali, in alto a sinistra</td>
+<td>Simula un biglietto valido per oggi (bordo bianco quando è attivo)</td>
+</tr>
+<tr>
+<td>Sono in sede</td>
+<td>Scheda della sede, accanto a Indietro</td>
+<td>Fa risultare l'utente dentro la sede: si sbloccano contenuti speciali, Chiedi aiuto, navigazione</td>
+</tr>
+<tr>
+<td>Simula un allarme</td>
+<td>Scheda della sede, accanto a Sono in sede</td>
+<td>Fa partire l'allarme di evacuazione</td>
+</tr>
+<tr>
+<td>Simula la tua posizione</td>
+<td>Esplora, sulla mappa</td>
+<td>Sposta l'utente in un punto della città o davanti a una sede</td>
+</tr>
+<tr>
+<td>Simula una scansione</td>
+<td>Scanner, sotto la barra</td>
+<td>Finge di inquadrare un QR</td>
+</tr>
+<tr>
+<td>Simula passo · Simula posizione persa/ritrovata</td>
+<td>Navigazione nel museo, sotto la barra</td>
+<td>Fa avanzare la navigazione o perde il segnale dei beacon</td>
+</tr>
+<tr>
+<td>Simula passo verso la tappa</td>
+<td>Navigazione di un itinerario</td>
+<td>Avanza di circa 250 m verso la tappa</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Consiglio per le demo</strong>: ricaricare la pagina riporta al benvenuto ma conserva le preferenze di accessibilità scelte (sono salvate davvero). Per ripartire da zero usa Profilo → Rivedi il primo accesso.</p>
+<h2>Primo accesso (uguale nei due prototipi)</h2>
+<p>Il primo accesso mostra in pochi minuti l'identità del cliente e l'attenzione all'accessibilità: è il punto di partenza di ogni demo.</p>
+<ol>
+<li><strong>Splash</strong>: logo, nome e sottotitolo del cliente (un tocco la salta). Confronta i due prototipi: stessa app, colori e caratteri diversi.</li>
+<li><strong>Benvenuto</strong>: slide scritte dal cliente nel CMS; nessuno scorrimento automatico; "Salta" sempre disponibile.</li>
+<li><strong>Come preferisci usare l'app?</strong> Sei profili, anche più di uno: <em>Non vedo</em>, <em>Vedo poco</em>, <em>Non sento o sento poco</em>, <em>Mi muovo in carrozzina o con fatica</em>, <em>Preferisco testi semplici</em>, <em>Preferisco ambienti tranquilli</em>. Sotto, "Cosa cambia" dice subito l'effetto.<ul>
+<li>Da mostrare: scegli <strong>Vedo poco</strong> → contrasto elevato, testo più grande e in grassetto, all'istante.</li>
+<li>Scegli <strong>Non vedo</strong> → nei musei la guida passa all'audiodescrizione e le indicazioni diventano "a ore".</li>
+</ul>
+</li>
+<li><strong>Accedi / Registrati</strong>: i campi sono già compilati con l'utente demo (Roma Giulia Bianchi, Milano Luca Ferrari; password <em>museo2026</em>). C'è anche "Continua come ospite".<ul>
+<li>Caso d'errore: passa a Registrati, svuota un campo e tocca il pulsante → sotto ogni campo compare cosa correggere e il lettore di schermo sente "Ci sono 2 campi da correggere".</li>
+<li>Consensi separati e non spuntati in partenza.</li>
+</ul>
+</li>
+<li><strong>Permessi</strong> (solo dopo una registrazione): notifiche, posizione, fotocamera, Bluetooth, ognuno con a cosa serve e cosa manca senza. Si possono negare: l'app li richiederà al momento del bisogno.</li>
+</ol>
+<p>Tutto si cambia poi da <strong>Profilo → Accessibilità</strong> e <strong>Profilo → Permessi</strong>.</p>
+<h2>Caravaggio a Roma: una mostra diffusa</h2>
+<p>Roma mostra il caso "una mostra su più sedi": 9 sedi in città, una sola mostra, un pass a fasce orarie, la navigazione dentro le Scuderie del Quirinale (2 piani, un beacon per opera). Stile caldo: rosso Caravaggio e Playfair Display.</p>
+<table>
+<thead>
+<tr>
+<th>Caso d'uso</th>
+<th>Dove andare</th>
+<th>Cosa toccare e cosa si vede</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mostra su più sedi</td>
+<td>Home → copertina della mostra</td>
+<td>Tab Info, Artista (solo biografia: mostra monografica), Opere, Mappe, Percorsi. Niente cuore sulla mostra: le mostre diffuse non si mettono nei preferiti</td>
+</tr>
+<tr>
+<td>Anteprima gratuita</td>
+<td>Tab Opere della mostra, senza biglietto</td>
+<td>Solo alcune opere sono aperte, le altre hanno il lucchetto; la pianta resta visibile</td>
+</tr>
+<tr>
+<td>Biglietto di oggi in home</td>
+<td>Tasto nero <strong>Oggi</strong></td>
+<td>Compare il biglietto in alto in home; in Biglietti un QR per persona in un carosello</td>
+</tr>
+<tr>
+<td>Acquisto con fasce orarie</td>
+<td>Biglietti → Caravaggio Pass</td>
+<td>Data, fascia, tariffe con a chi spettano, extra (catalogo), totale; il pulsante dice cosa manca se tocchi troppo presto</td>
+</tr>
+<tr>
+<td>Contenuti in sede</td>
+<td>Scuderie → tasto nero <strong>Sono in sede</strong> → opera n. 3 <em>Testa di Medusa</em></td>
+<td>Prima avviso "Solo in sede", poi realtà aumentata disponibile. Nel pannello "Senza realtà aumentata" lo stesso contenuto a parole</td>
+</tr>
+<tr>
+<td>Opera da toccare</td>
+<td>Stessa scheda <em>Medusa</em> (anche <em>Canestra di frutta</em>, <em>Cena in Emmaus</em>)</td>
+<td>Riquadro "Riproduzione tattile" con nota; icona negli elenchi</td>
+</tr>
+<tr>
+<td>Guida in più versioni</td>
+<td><em>Medusa</em> o <em>Vocazione di San Matteo</em> (San Luigi dei Francesi)</td>
+<td>Audiodescrizione, facile da leggere, LIS (Vocazione); la versione scelta vale per tutte le opere</td>
+</tr>
+<tr>
+<td>Navigazione per non vedenti</td>
+<td>Profilo → Accessibilità → profilo di percorso <em>Non vedente</em>; poi Scuderie → tab Mappa → Portami a… un'opera del secondo piano</td>
+<td>Indicazioni relative al corpo e "a ore", porta automatica e porta pesante annunciate, riferimenti non visivi. Avanza con <strong>Simula passo</strong>; prova <strong>Simula posizione persa</strong></td>
+</tr>
+<tr>
+<td>Pianta sensoriale</td>
+<td>Scuderie → tab Mappa → filtro Sensoriale</td>
+<td>Sala 2 spesso affollata, Sala 5 a volte rumorosa, Sala 7 a volte affollata: tratteggio, simbolo ed elenco a testo. Con il profilo <em>Meno affollato</em> il percorso le evita</td>
+</tr>
+<tr>
+<td>Cosa c'è intorno</td>
+<td>Durante la navigazione nelle Scuderie</td>
+<td>Servizi e opere vicini con direzione e distanza; sotto i 3 m "Qui accanto"</td>
+</tr>
+<tr>
+<td>Percorsi tematici</td>
+<td>Scuderie → tab Percorsi → <em>Il giovane Caravaggio</em> → Inizia il percorso guidato</td>
+<td>Opere divise per sala, Precedente/Successiva sempre attivi, barra del percorso nella scheda dell'opera</td>
+</tr>
+<tr>
+<td>Itinerari in città</td>
+<td>Esplora → Itinerari → <em>Le chiese di Campo Marzio</em> → Segui l'itinerario</td>
+<td>Tappa "1 di N", indicazione verso la tappa; tasto nero <strong>Simula passo verso la tappa</strong> fino a "Sei arrivato"</td>
+</tr>
+<tr>
+<td>Allarme</td>
+<td>Scuderie → tasto nero <strong>Simula un allarme</strong></td>
+<td>Schermo intero, suono, vibrazione; "Portami all'uscita di emergenza più vicina" senza ascensori</td>
+</tr>
+<tr>
+<td>Chiedi aiuto</td>
+<td>Qualsiasi schermata dopo "Sono in sede"</td>
+<td>Pulsante subito a sinistra dello scanner; motivo, posizione nella sede, Chiama</td>
+</tr>
+<tr>
+<td>Tastierino dell'audioguida</td>
+<td>Scanner → "Digita il numero dell'opera", oppure tab Opere della mostra</td>
+<td>Digita 3 → si apre <em>Medusa</em>; un numero inesistente dice perché non apre nulla</td>
+</tr>
+</tbody>
+</table>
+<h2>MIRA · Musei in Rete Milano: un polo museale</h2>
+<p>Milano mostra il caso "tanti musei, collezioni e mostre temporanee": 5 musei, 19 esposizioni, 143 opere, 8 percorsi, piante interne in 3 musei con due modi di localizzare l'utente. Stile Luce blu.</p>
+<table>
+<thead>
+<tr>
+<th>Caso d'uso</th>
+<th>Dove andare</th>
+<th>Cosa toccare e cosa si vede</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Polo con collezioni e mostre</td>
+<td>Home → carosello "Mostre in corso e in arrivo" → Vedi tutto; poi un museo</td>
+<td>Scheda della sede con tab Info · Mostre · Mappa · Percorsi · News · Eventi; archivio delle mostre concluse chiuso di serie</td>
+</tr>
+<tr>
+<td>Tariffe</td>
+<td>Una collezione o mostra → tab Info → Tariffe</td>
+<td>Riga chiusa "Dal € … · N tariffe gratuite", aperta con a chi spetta ogni tariffa</td>
+</tr>
+<tr>
+<td>Ascensore fuori servizio</td>
+<td>Castello Sforzesco → tab Mappa → Ascensore A; poi Portami a… un'opera del primo piano con profilo <em>Senza scale</em></td>
+<td>Avviso "In manutenzione: usare l'ascensore B in fondo al corridoio"; il percorso passa dall'ascensore B</td>
+</tr>
+<tr>
+<td>Pavimento irregolare</td>
+<td>Castello → Portami a… qualsiasi opera, partendo dall'ingresso</td>
+<td>Porta pesante a spinta e "Attenzione: pavimento irregolare" subito dopo l'ingresso</td>
+</tr>
+<tr>
+<td>Beacon per sala</td>
+<td>Brera → tab Percorsi → <em>Brera in un'ora</em> → Inizia</td>
+<td>La navigazione porta alla sala, non all'opera: "Sei nella sala: Sala VI. Qui trovi…" e i pulsanti per le opere del percorso in quella sala</td>
+</tr>
+<tr>
+<td>Pianta sensoriale</td>
+<td>Museo del Novecento → tab Mappa → filtro Sensoriale</td>
+<td>Sala del Quarto Stato e mostra Boccioni affollate, Sala Fontana a volte affollata; annuncio entrando nella sala</td>
+</tr>
+<tr>
+<td>Opere da toccare</td>
+<td><em>Pietà Rondanini</em> (riproduzione), <em>Violino</em> al Castello (originale), <em>Cristo morto</em> (disegno a rilievo)</td>
+<td>Riquadro tattile nella scheda, icona negli elenchi</td>
+</tr>
+<tr>
+<td>Realtà aumentata e alternativa</td>
+<td>Brera → <strong>Sono in sede</strong> → <em>Cristo morto</em>; oppure Castello → <em>Sala delle Asse</em></td>
+<td>Pannello del contenuto con "Apri in realtà aumentata" (simulato) e "Senza realtà aumentata"</td>
+</tr>
+<tr>
+<td>Preferiti e itinerario dell'utente</td>
+<td>Cuore su due opere del Castello e una di Brera → Esplora → Mappa → filtro Preferiti</td>
+<td>Un segnaposto per sede con il numero (Castello "2"); "Crea un itinerario dai preferiti" → ordine dalla posizione, Salva, Segui l'itinerario</td>
+</tr>
+<tr>
+<td>Posizione e distanze</td>
+<td>Esplora → La mia posizione; tasto nero <strong>Simula la tua posizione</strong> → Davanti a Brera</td>
+<td>Sedi ordinate per distanza con tempo a piedi; davanti alla sede l'utente risulta in sede da solo (entro 80 m)</td>
+</tr>
+<tr>
+<td>Eventi con fasce e tipologie</td>
+<td>Eventi → <em>Laboratorio camera oscura</em> → Prenota</td>
+<td>Data, fascia, partecipanti per tipologia (ragazzi, adulti), totale; filtro degli eventi accessibili</td>
+</tr>
+<tr>
+<td>News con collegamenti</td>
+<td>Home → una news</td>
+<td>Pulsanti sotto il testo che aprono mostra, percorso, evento o biglietto</td>
+</tr>
+<tr>
+<td>Biglietti attivi e archivio</td>
+<td>Biglietti</td>
+<td>Attivi (Boccioni, 3 dicembre, fascia 15–16) e Archivio (già usati, senza QR)</td>
+</tr>
+</tbody>
+</table>
+<h2>Funzioni comuni da mostrare in entrambi</h2>
+<p>Queste funzioni sono uguali nei due prototipi: conviene mostrarle una volta sola, nel prototipo più vicino al cliente che guarda.</p>
+<ul>
+<li><strong>Scanner sempre nello stesso punto</strong>: in alto a destra in home, Esplora, Biglietti, Profilo e in tutte le schede. Senza permesso della fotocamera mostra "Fotocamera non attiva" e resta il codice da digitare.</li>
+<li><strong>Scheda dell'opera</strong>: Preferiti, Condividi, Scanner in alto; immagine a tutta larghezza, "Vedi l'immagine intera" ingrandibile; guida con trascrizione sempre leggibile; con riproduzione automatica l'audioguida passa all'opera successiva.</li>
+<li><strong>Profilo → Accessibilità</strong>: versione preferita della guida, profilo di percorso (Più breve, Senza scale, Non vedente, Con pause, Meno affollato), contrasto elevato, testo fino al 200%, grassetto, riduci il movimento, voce delle indicazioni (lettore di schermo o voce dell'app, con "Prova la voce").<ul>
+<li>Da mostrare: con <strong>Riduci il movimento</strong> caroselli fermi e schermate che cambiano senza animazione.</li>
+<li>Con il testo al 150–200% le schermate vanno a capo senza tagliare nulla.</li>
+</ul>
+</li>
+<li><strong>Visita senza rete</strong>: scheda di una sede → tab Info → "Scarica per la visita" (dimensione, avanzamento, Elimina; simulato).</li>
+<li><strong>Dichiarazione di accessibilità</strong> e modulo di segnalazione: Profilo, in fondo.</li>
+<li><strong>Orientamento orizzontale</strong>: ruotando il telefono l'app resta intera (sul computer non si vede).</li>
+</ul>
+<h2>L'area di gestione dei clienti</h2>
+<p>Ogni cliente aggiorna la sua app da un'area di gestione col suo marchio, più semplice del pannello Strapi (che usa solo Digitouch). Nella prova le modifiche restano nel browser di chi la usa: non cambiano l'app.</p>
+<p><strong>Accesso</strong>: dalla pagina di presentazione o di avvio, "Apri l'area di gestione". Password per tutti: <em>gestione2026</em>.</p>
+<table>
+<thead>
+<tr>
+<th>Utente</th>
+<th>Ruolo</th>
+<th>Cosa può fare</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>amministratore@mira-milano.example · amministratore@caravaggio-roma.example</td>
+<td>Amministratore (lo crea Digitouch)</td>
+<td>Tutto, più Utenti e Import da Excel</td>
+</tr>
+<tr>
+<td>redazione@mira-milano.example · redazione@caravaggio-roma.example</td>
+<td>Redattore</td>
+<td>Modifica e pubblica i contenuti, esporta in Excel</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Caso d'uso</th>
+<th>Dove andare</th>
+<th>Cosa si vede</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cosa resta da fare</td>
+<td>Panoramica</td>
+<td>Numeri, errori, testi da tradurre, bozze con "Pubblica tutte le bozze", ultime modifiche</td>
+</tr>
+<tr>
+<td>Controllo prima di salvare</td>
+<td>Opere → <em>Cristo morto</em> (Milano) → svuota il testo alternativo → Salva</td>
+<td>Elenco di cosa correggere in alto, con collegamento al campo; il salvataggio è bloccato come in Strapi</td>
+</tr>
+<tr>
+<td>Codice QR doppio</td>
+<td>Opere → un'opera → Codice QR di un'altra opera</td>
+<td>"Codice QR … già usato dall'opera …"</td>
+</tr>
+<tr>
+<td>Ordine delle opere in mostra</td>
+<td>Mostre e collezioni → una mostra → Sezioni e opere</td>
+<td>Frecce Sposta su/giù (niente trascinamento), Aggiungi con ricerca</td>
+</tr>
+<tr>
+<td>Ascensore fuori servizio</td>
+<td>Piante dei musei → Castello Sforzesco → Ascensore A</td>
+<td>Stato e avviso per i visitatori; il segno sulla pianta diventa rosso con la croce</td>
+</tr>
+<tr>
+<td>Sala affollata</td>
+<td>Piante dei musei → una sala → Affollamento</td>
+<td>Sala tratteggiata sulla pianta, nota per i visitatori</td>
+</tr>
+<tr>
+<td>Traduzioni</td>
+<td>Traduzioni → English</td>
+<td>Testo italiano accanto alla casella da tradurre</td>
+</tr>
+<tr>
+<td>Export Excel</td>
+<td>Import ed export Excel → Scarica tutti i contenuti</td>
+<td>Foglio "Leggimi", un foglio per tipo, una colonna per lingua</td>
+</tr>
+<tr>
+<td>Import Excel</td>
+<td>Stessa pagina → Scegli il file Excel (da amministratore)</td>
+<td>Riepilogo nuovi/modificati/invariati ed errori per foglio e riga, poi "Applica l'import"</td>
+</tr>
+<tr>
+<td>Nuovo redattore</td>
+<td>Utenti → Aggiungi un utente; poi Esci e rientra con il suo indirizzo</td>
+<td>Il redattore non vede Utenti e non può importare</td>
+</tr>
+<tr>
+<td>Ricominciare</td>
+<td>Panoramica → Ripristina i dati iniziali</td>
+<td>Tutto torna come nei prototipi</td>
+</tr>
+</tbody>
+</table>
+<h2>Cosa è simulato (da dire durante la demo)</h2>
+<p>Il prototipo è completo nell'esperienza, ma le parti che dipendono dal telefono o da servizi esterni sono simulate; le farà vere il team di sviluppo.</p>
+<table>
+<thead>
+<tr>
+<th>Simulato oggi</th>
+<th>Nell'app vera</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Posizione in città e arrivo alle tappe</td>
+<td>GPS del telefono, "solo mentre usi l'app"</td>
+</tr>
+<tr>
+<td>Posizione nel museo (Simula passo)</td>
+<td>Beacon Bluetooth con conferma ai punti di decisione</td>
+</tr>
+<tr>
+<td>Richieste dei permessi</td>
+<td>Finestre del sistema iOS e Android</td>
+</tr>
+<tr>
+<td>Pagamento dei biglietti e accesso con Google, Apple, Facebook</td>
+<td>Pagamento vero e accesso senza test cognitivi</td>
+</tr>
+<tr>
+<td>Realtà aumentata, video extra</td>
+<td>Esperienza AR vera e video con sottotitoli</td>
+</tr>
+<tr>
+<td>Allarme e Chiedi aiuto</td>
+<td>Notifica critica dal sistema della sede; richiesta che arriva al personale</td>
+</tr>
+<tr>
+<td>Visita senza rete</td>
+<td>Contenuti, file e mappe salvati sul telefono</td>
+</tr>
+<tr>
+<td>Affollamento delle sale</td>
+<td>Dati in tempo reale da sensori o conteggio ingressi</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Già vero nel prototipo</strong>: preferenze di accessibilità salvate sul telefono, voce dell'app per le indicazioni, mappe OpenStreetMap, CMS con controlli e ruoli.</p>
+<p><strong>Limiti noti dei dati</strong>: testi alternativi di Milano, versioni senza realtà aumentata e punti di riferimento nei musei sono bozze scritte per il prototipo; quelli definitivi spettano ai musei. Alcune foto di Milano non corrispondono del tutto alla scheda (Avorio Trivulzio, Madonna della Candeletta, Idroscalo).</p>
+</main></body></html>

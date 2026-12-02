@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Mostre, Musei, Territori · Prototipi</title>
+<link rel="icon" type="image/png" href="marchio/piattaforma.png">
+<style>
+  :root { --navy: #0B3D6B; --text: #15181d; --muted: #4f5866; --line: #d8dee6; --bg: #F4F6F8; --r: 14px; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif; color: var(--text); background: var(--bg); }
+  a { color: var(--navy); }
+  :focus-visible { outline: 3px solid #1a73e8; outline-offset: 2px; }
+  .skip { position: absolute; left: 8px; top: -60px; background: #000; color: #fff; padding: 10px 14px; border-radius: 6px; }
+  .skip:focus { top: 8px; }
+  header { background: linear-gradient(135deg, #0B3D6B, #0070C0); color: #fff; padding: 40px 24px 48px; }
+  .wrap { max-width: 1040px; margin: 0 auto; }
+  header .brand { display: flex; align-items: center; gap: 16px; }
+  header img { width: 64px; height: 64px; border-radius: 16px; background: #fff; }
+  header h1 { margin: 0; font-size: 2rem; line-height: 1.2; }
+  header p { margin: 6px 0 0; opacity: .9; }
+  .notice { background: #FFF8E1; color: #5c4400; border-bottom: 1px solid #f0e1b0; padding: 10px 24px; font-size: .95rem; }
+  main { padding: 32px 24px 64px; }
+  h2 { font-size: 1.35rem; margin: 32px 0 6px; }
+  .lead { color: var(--muted); margin: 0 0 18px; max-width: 72ch; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap: 18px; }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: var(--r); padding: 22px; display: flex; flex-direction: column; gap: 12px; border-top: 6px solid var(--c, var(--navy)); }
+  .card h3 { margin: 0; font-size: 1.25rem; display: flex; align-items: center; gap: 12px; }
+  .card h3 img { width: 48px; height: 48px; border-radius: 12px; flex: none; }
+  .card p { margin: 0; color: var(--muted); }
+  .btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; }
+  .btn { display: inline-flex; align-items: center; min-height: 46px; padding: 10px 18px; border-radius: 10px; font-weight: 650; text-decoration: none; border: 2px solid var(--c, var(--navy)); }
+  .btn.primary { background: var(--c, var(--navy)); color: #fff; }
+  .btn.secondary { background: #fff; color: var(--c, var(--navy)); }
+  .small { font-size: .9rem; }
+  .muted { color: var(--muted); }
+  details { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px; }
+  summary { cursor: pointer; font-weight: 650; }
+  .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+  .box { background: #fff; border: 1px solid var(--line); border-radius: var(--r); padding: 20px; }
+  .box h3 { margin: 0 0 8px; font-size: 1.05rem; }
+  .box ul { margin: 0; padding-left: 1.2em; }
+  footer { color: var(--muted); font-size: .85rem; padding: 0 24px 40px; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+</style>
+</head>
+<body>
+<a href="#contenuto" class="skip">Vai al contenuto</a>
+<header>
+  <div class="wrap">
+    <div class="brand">
+      <img src="marchio/piattaforma.png" alt="">
+      <div>
+        <h1>Mostre, Musei, Territori</h1>
+        <p>La piattaforma di Digitouch per musei, mostre e territori: un'app per ogni cliente, accessibile, e un'area per gestirne i contenuti.</p>
+      </div>
+    </div>
+  </div>
+</header>
+<div class="notice" role="note"><div class="wrap"><strong>Prototipi riservati.</strong> Non diffondere il collegamento. Contenuti, immagini e dati sono dimostrativi.</div></div>
+<main id="contenuto" class="wrap">
+  <h2>I prototipi</h2>
+  <p class="lead">Stessa piattaforma, due clienti con identità diverse. Per ognuno: l'app dei visitatori e l'area con cui il cliente aggiorna i contenuti.</p>
+  <div class="grid">
+    <section class="card" style="--c:#8C2B1E" aria-labelledby="t-caravaggio">
+      <h3 id="t-caravaggio"><img src="marchio/caravaggio_roma.png" alt="">Caravaggio a Roma</h3>
+      <p>Mostra diffusa su 9 sedi, 38 opere, 3 itinerari</p>
+      <p class="small">Luce e ombra nella città eterna</p>
+      <div class="btns">
+        <a class="btn primary" href="caravaggio/">Apri l'app<span class="sr-only"> Caravaggio a Roma</span></a>
+        <a class="btn secondary" href="gestione/caravaggio/">Area di gestione<span class="sr-only"> Caravaggio a Roma</span></a>
+      </div>
+      <details class="small"><summary>Utenti di prova dell'area di gestione</summary><p>amministratore@caravaggio-roma.example (amministratore)<br>redazione@caravaggio-roma.example (redattore)<br>Password: gestione2026</p></details>
+    </section>
+    <section class="card" style="--c:#0050ED" aria-labelledby="t-mira">
+      <h3 id="t-mira"><img src="marchio/mira_milano.png" alt="">MIRA · Musei in Rete Milano</h3>
+      <p>Polo museale: 5 musei, 6 collezioni permanenti, 13 mostre temporanee</p>
+      <p class="small">Musei in Rete Milano</p>
+      <div class="btns">
+        <a class="btn primary" href="mira/">Apri l'app<span class="sr-only"> MIRA · Musei in Rete Milano</span></a>
+        <a class="btn secondary" href="gestione/mira/">Area di gestione<span class="sr-only"> MIRA · Musei in Rete Milano</span></a>
+      </div>
+      <details class="small"><summary>Utenti di prova dell'area di gestione</summary><p>amministratore@mira-milano.example (amministratore)<br>redazione@mira-milano.example (redattore)<br>Password: gestione2026</p></details>
+    </section>
+  </div>
+
+  <h2>Come provarli</h2>
+  <div class="cols">
+    <div class="box">
+      <h3>L'app</h3>
+      <ul>
+        <li>Sul computer compare dentro un riquadro da telefono; sul telefono si apre a schermo intero e si può aggiungere alla schermata Home.</li>
+        <li>I <strong>tasti neri</strong> simulano ciò che il telefono farebbe da solo: essere in sede, la posizione, la scansione di un QR, l'allarme.</li>
+        <li>Accesso già compilato con l'utente di prova; anche "Continua come ospite".</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h3>L'area di gestione</h3>
+      <ul>
+        <li>Password per tutti gli utenti di prova: <strong>gestione2026</strong>.</li>
+        <li>Le modifiche restano nel browser di chi prova e non cambiano l'app; "Ripristina i dati iniziali" nella Panoramica.</li>
+        <li>L'amministratore gestisce anche gli utenti e l'import da Excel.</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h3>Guida ai casi d'uso</h3>
+      <p class="small">Dove andare e cosa toccare per vedere ogni funzione: navigazione per non vedenti, ascensore fuori servizio, beacon per sala, realtà aumentata con alternativa, import Excel…</p>
+      <p><a class="btn secondary" href="guida.html">Apri la guida</a></p>
+    </div>
+  </div>
+</main>
+<footer><div class="wrap">Digitouch · Mostre, Musei, Territori · prototipo aggiornato al 2 dicembre 2026.</div></footer>
+</body>
+</html>

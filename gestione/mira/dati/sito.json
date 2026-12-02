@@ -1,0 +1,6 @@
+{
+  "media": {
+    "assets/": "../../mira/assets/assets/",
+    "branding/mira_milano/": "marchio/mira_milano/"
+  }
+}

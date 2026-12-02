@@ -1,0 +1,207 @@
+{
+  "clientId": "caravaggio_roma",
+  "appName": {
+    "it": "Caravaggio a Roma",
+    "en": "Caravaggio in Rome"
+  },
+  "tagline": {
+    "it": "Luce e ombra nella città eterna",
+    "en": "Light and shadow in the Eternal City"
+  },
+  "icon": "branding/caravaggio_roma/icona.png",
+  "defaultLocale": "it",
+  "locales": [
+    "it",
+    "en"
+  ],
+  "demoBanner": true,
+  "theme": {
+    "brightness": "light",
+    "colors": {
+      "primary": "#8C2B1E",
+      "onPrimary": "#FFFFFF",
+      "secondary": "#87652A",
+      "onSecondary": "#1A1410",
+      "background": "#F4F1EC",
+      "surface": "#FFFFFF",
+      "surfaceMuted": "#F7F3EE",
+      "onSurface": "#1A1410",
+      "onSurfaceMuted": "#6B6158",
+      "border": "#E7DDD1",
+      "success": "#2E6B3F",
+      "warning": "#9F5B11",
+      "heroStart": "#1A1410",
+      "heroEnd": "#3A2418",
+      "accent": "#8E621F",
+      "accentSoft": "#F5ECE1",
+      "onAccentSoft": "#5A2A1A",
+      "shadowColor": "#3A2418"
+    },
+    "typography": {
+      "headingFamily": "PlayfairDisplay",
+      "bodyFamily": "Inter",
+      "scale": 1,
+      "headingWeight": 600,
+      "headingLetterSpacing": -0.01
+    },
+    "shape": {
+      "radiusSmall": 12,
+      "radiusMedium": 18,
+      "radiusLarge": 28
+    },
+    "spacing": {
+      "unit": 4
+    },
+    "style": {
+      "hero": "light",
+      "buttons": "pill",
+      "cards": "elevated",
+      "eyebrows": true,
+      "glassBars": true
+    }
+  },
+  "modules": [
+    "home",
+    "exhibitions",
+    "venues",
+    "artworks",
+    "audioguide",
+    "onsite",
+    "indoormap",
+    "routes",
+    "itineraries",
+    "myitineraries",
+    "explore",
+    "news",
+    "events",
+    "tickets",
+    "scanner",
+    "profile",
+    "newsletter"
+  ],
+  "navigation": [
+    "home",
+    "explore",
+    "tickets",
+    "profile"
+  ],
+  "layout": {
+    "venueDetail": "tabs",
+    "exhibitionDetail": "tabs"
+  },
+  "archive": {
+    "newsCurrentDays": 60,
+    "newsArchiveDays": 365,
+    "eventsArchiveDays": 180
+  },
+  "maps": {
+    "tileUrl": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+    "attribution": "© OpenStreetMap contributors",
+    "maxZoom": 19
+  },
+  "freePreviewMax": 3,
+  "accessibility": {
+    "status": "parziale",
+    "standard": "WCAG 2.1 AA (EN 301 549)",
+    "updated": "2026-11-27",
+    "statementUrl": "https://www.caravaggio-roma.example/accessibilita",
+    "feedbackEmail": "accessibilita@caravaggio-roma.example",
+    "responseDays": 30,
+    "summary": "Caravaggio a Roma si impegna a rendere la propria app accessibile, in conformità alla Legge 4/2004 e al D.Lgs. 82/2022. Questa dichiarazione riguarda l'app per iOS e Android.",
+    "limits": [
+      "Alcune opere non hanno ancora l'audiodescrizione: la stiamo aggiungendo gradualmente, a partire da quelle in evidenza.",
+      "I video in LIS sono disponibili per due opere; gli altri saranno pubblicati entro la fine della mostra.",
+      "La mappa del territorio è schematica: le stesse informazioni sono sempre disponibili in forma di elenco."
+    ]
+  },
+  "onboarding": [
+    {
+      "icon": "museum",
+      "title": {
+        "it": "Benvenuto in Caravaggio a Roma",
+        "en": "Welcome to Caravaggio in Rome"
+      },
+      "text": {
+        "it": "Resta aggiornato su mostre, eventi e novità in tempo reale.",
+        "en": "Stay up to date on exhibitions, events and news in real time."
+      }
+    },
+    {
+      "icon": "audioguide",
+      "title": {
+        "it": "L'audioguida in tasca",
+        "en": "The audio guide in your pocket"
+      },
+      "text": {
+        "it": "Ascolta le opere con il numero dell'audioguida, inquadra il QR o tocca la pianta delle sale.",
+        "en": "Listen to the works by audio guide number, scan the QR code or tap the floor plan."
+      }
+    },
+    {
+      "icon": "tickets",
+      "title": {
+        "it": "Biglietti sempre con te",
+        "en": "Tickets always with you"
+      },
+      "text": {
+        "it": "Acquista online, scegli la fascia oraria e mostra all'ingresso un QR per persona, anche offline.",
+        "en": "Buy online, choose your time slot and show one QR per person at the entrance, even offline."
+      }
+    },
+    {
+      "icon": "accessibility",
+      "title": {
+        "it": "Pensata per tutti",
+        "en": "Designed for everyone"
+      },
+      "text": {
+        "it": "Audiodescrizioni, video in LIS, testi facili da leggere e testo più grande: scegli dal Profilo.",
+        "en": "Audio description, sign language videos, easy-to-read texts and larger text: choose in your Profile."
+      }
+    }
+  ],
+  "auth": {
+    "providers": [
+      "google",
+      "apple",
+      "facebook"
+    ],
+    "guest": true
+  },
+  "home": [
+    {
+      "type": "hero_exhibition",
+      "exhibitionId": "caravaggio-roma"
+    },
+    {
+      "type": "venues",
+      "title": {
+        "it": "Le sedi della mostra",
+        "en": "Exhibition venues"
+      }
+    },
+    {
+      "type": "itineraries",
+      "title": {
+        "it": "Itinerari in città",
+        "en": "City itineraries"
+      }
+    },
+    {
+      "type": "highlights",
+      "limit": 6,
+      "title": {
+        "it": "Capolavori",
+        "en": "Masterpieces"
+      }
+    },
+    {
+      "type": "news",
+      "limit": 2
+    },
+    {
+      "type": "events",
+      "limit": 3
+    }
+  ]
+}

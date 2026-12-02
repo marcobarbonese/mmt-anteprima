@@ -1,0 +1,4391 @@
+{
+  "organization": {
+    "name": "Caravaggio a Roma — prototipo dimostrativo",
+    "description": {
+      "it": "Mostra diffusa di fantasia, creata per dimostrare la piattaforma. Collega le opere di Caravaggio custodite a Roma nei luoghi reali dove si trovano. Testi a scopo illustrativo. I prestiti alle Scuderie del Quirinale sono immaginari.",
+      "en": "A fictional city-wide exhibition built to demonstrate the platform, linking Caravaggio's works in Rome to the real places where they are kept. Texts are illustrative. Loans to the Scuderie del Quirinale are imaginary."
+    },
+    "email": "info@example.org",
+    "phone": "+39 06 0000 0000"
+  },
+  "artists": [
+    {
+      "id": "caravaggio",
+      "name": "Michelangelo Merisi da Caravaggio",
+      "life": "Milano 1571 – Porto Ercole 1610",
+      "bio": {
+        "it": "Formatosi in Lombardia, arriva a Roma intorno al 1592. Dalle prime tele di genere alle grandi commissioni pubbliche, rivoluziona la pittura con l'osservazione dal vero e un uso drammatico della luce. Nel 1606 lascia Roma dopo l'uccisione di Ranuccio Tomassoni e prosegue la carriera tra Napoli, Malta e la Sicilia.",
+        "en": "Trained in Lombardy, he reached Rome around 1592. From early genre pieces to major public commissions, he transformed painting through direct observation and a dramatic use of light. In 1606 he fled Rome and continued working in Naples, Malta and Sicily."
+      }
+    }
+  ],
+  "venues": [
+    {
+      "id": "scuderie",
+      "type": "exhibition_space",
+      "name": "Scuderie del Quirinale",
+      "short": {
+        "it": "Sede centrale · opere in prestito",
+        "en": "Main venue · works on loan"
+      },
+      "description": {
+        "it": "Le antiche scuderie papali di fronte al Quirinale sono il cuore della mostra: qui si comincia, si ritira il pass e si incontrano i capolavori arrivati in prestito da altri musei italiani, per raccontare il Caravaggio lontano da Roma accanto a quello che non può muoversi dalle chiese.",
+        "en": "The former papal stables facing the Quirinal are the exhibition hub: start here, collect your pass and see masterpieces on loan from other Italian museums."
+      },
+      "address": "Via XXIV Maggio 16, Roma",
+      "lat": 41.8992,
+      "lng": 12.4868,
+      "hours": {
+        "it": "Tutti i giorni 10:00–20:00 · sabato fino alle 22:30",
+        "en": "Daily 10am–8pm · Saturday until 10:30pm"
+      },
+      "admission": {
+        "it": "Incluso nel Caravaggio Pass",
+        "en": "Included in the Caravaggio Pass"
+      },
+      "accessibility": {
+        "it": "Pienamente accessibile, ascensori a tutti i piani",
+        "en": "Fully accessible, lifts to all floors"
+      },
+      "floors": [
+        "Primo piano",
+        "Secondo piano"
+      ],
+      "indoorMap": true,
+      "image": "assets/images/roma/venues/scuderie.jpg",
+      "phone": null,
+      "email": null,
+      "services": [],
+      "accessFeatures": [
+        {
+          "type": "step_free",
+          "note": "Ingresso da via XXIV Maggio con rampa"
+        },
+        {
+          "type": "lift",
+          "note": "Tutti i piani"
+        },
+        {
+          "type": "accessible_wc"
+        },
+        {
+          "type": "wheelchair_loan",
+          "note": "Su richiesta alla biglietteria"
+        },
+        {
+          "type": "guide_dogs"
+        },
+        {
+          "type": "tactile",
+          "note": "Percorso con riproduzioni a rilievo di 5 opere"
+        },
+        {
+          "type": "lis",
+          "note": "Visite in LIS una volta al mese"
+        },
+        {
+          "type": "seating"
+        }
+      ]
+    },
+    {
+      "id": "borghese",
+      "type": "museum",
+      "name": "Galleria Borghese",
+      "short": {
+        "it": "La più ricca raccolta di Caravaggio al mondo",
+        "en": "The richest Caravaggio collection in the world"
+      },
+      "description": {
+        "it": "Nella villa del cardinale Scipione Borghese, grande collezionista e committente del pittore, sono riunite sei tele che coprono l'intero arco della carriera romana: dagli esordi di genere fino all'ultimo periodo.",
+        "en": "The villa of Cardinal Scipione Borghese, a leading patron of the painter, holds six canvases spanning his whole Roman career."
+      },
+      "address": "Piazzale Scipione Borghese 5, Roma",
+      "lat": 41.9142,
+      "lng": 12.4922,
+      "hours": {
+        "it": "Mar–Dom 9:00–19:00 · ingresso su prenotazione",
+        "en": "Tue–Sun 9am–7pm · booking required"
+      },
+      "admission": {
+        "it": "Incluso nel Caravaggio Pass",
+        "en": "Included in the Caravaggio Pass"
+      },
+      "accessibility": {
+        "it": "Accessibile, ascensore disponibile",
+        "en": "Accessible, lift available"
+      },
+      "floors": [
+        "Piano terra",
+        "Primo piano"
+      ],
+      "indoorMap": false,
+      "image": "assets/images/roma/venues/borghese.jpg",
+      "phone": null,
+      "email": null,
+      "services": [],
+      "accessFeatures": [
+        {
+          "type": "step_free",
+          "note": "Ingresso dal piano seminterrato"
+        },
+        {
+          "type": "lift"
+        },
+        {
+          "type": "accessible_wc"
+        },
+        {
+          "type": "guide_dogs"
+        },
+        {
+          "type": "quiet_room"
+        }
+      ]
+    },
+    {
+      "id": "san-luigi",
+      "type": "church",
+      "name": "San Luigi dei Francesi",
+      "short": {
+        "it": "Il ciclo di San Matteo nella Cappella Contarelli",
+        "en": "The Saint Matthew cycle in the Contarelli Chapel"
+      },
+      "description": {
+        "it": "Chiesa nazionale dei francesi a Roma. Nella Cappella Contarelli si trova il ciclo dedicato a San Matteo, la prima grande commissione pubblica del pittore (1599–1602), che lo rese celebre in tutta la città.",
+        "en": "The French national church in Rome. The Contarelli Chapel holds the Saint Matthew cycle, the painter's first major public commission."
+      },
+      "address": "Piazza di San Luigi de' Francesi, Roma",
+      "lat": 41.8995,
+      "lng": 12.4747,
+      "hours": {
+        "it": "Tutti i giorni 9:30–12:45 e 14:30–18:30 · rispettare le funzioni",
+        "en": "Daily 9:30am–12:45pm and 2:30–6:30pm"
+      },
+      "admission": {
+        "it": "Ingresso libero · contenuti app con Caravaggio Pass",
+        "en": "Free entry · app content with Caravaggio Pass"
+      },
+      "accessibility": {
+        "it": "Accesso con rampa laterale",
+        "en": "Side ramp access"
+      },
+      "floors": [
+        "Navata"
+      ],
+      "indoorMap": false,
+      "image": "assets/images/roma/venues/san-luigi.jpg",
+      "phone": null,
+      "email": null,
+      "services": [],
+      "accessFeatures": [
+        {
+          "type": "step_free",
+          "note": "Rampa mobile su richiesta al sagrestano"
+        },
+        {
+          "type": "guide_dogs"
+        },
+        {
+          "type": "seating"
+        }
+      ]
+    },
+    {
+      "id": "santa-maria-popolo",
+      "type": "church",
+      "name": "Santa Maria del Popolo",
+      "short": {
+        "it": "Conversione e Crocifissione nella Cappella Cerasi",
+        "en": "Conversion and Crucifixion in the Cerasi Chapel"
+      },
+      "description": {
+        "it": "Basilica affacciata su Piazza del Popolo. Nella Cappella Cerasi, ai lati della pala di Annibale Carracci, si fronteggiano la Conversione di San Paolo e la Crocifissione di San Pietro (1601).",
+        "en": "Basilica on Piazza del Popolo. The Cerasi Chapel holds the Conversion of Saint Paul and the Crucifixion of Saint Peter (1601)."
+      },
+      "address": "Piazza del Popolo 12, Roma",
+      "lat": 41.9115,
+      "lng": 12.4764,
+      "hours": {
+        "it": "Lun–Sab 10:00–13:00 e 15:00–18:00 · Dom pomeriggio",
+        "en": "Mon–Sat 10am–1pm and 3–6pm · Sun afternoon"
+      },
+      "admission": {
+        "it": "Ingresso libero · contenuti app con Caravaggio Pass",
+        "en": "Free entry · app content with Caravaggio Pass"
+      },
+      "accessibility": {
+        "it": "Gradini all'ingresso principale",
+        "en": "Steps at main entrance"
+      },
+      "floors": [
+        "Navata"
+      ],
+      "indoorMap": false,
+      "image": "assets/images/roma/venues/santa-maria-popolo.jpg",
+      "phone": null,
+      "email": null,
+      "services": [],
+      "accessFeatures": [
+        {
+          "type": "guide_dogs"
+        },
+        {
+          "type": "seating",
+          "note": "Panche nella navata"
+        }
+      ]
+    },
+    {
+      "id": "sant-agostino",
+      "type": "church",
+      "name": "Sant'Agostino",
+      "short": {
+        "it": "La Madonna dei Pellegrini",
+        "en": "The Madonna of the Pilgrims"
+      },
+      "description": {
+        "it": "A pochi passi da Piazza Navona, la basilica custodisce nella Cappella Cavalletti la Madonna dei Pellegrini (o di Loreto), celebre per i piedi sporchi dei due pellegrini inginocchiati.",
+        "en": "Near Piazza Navona, the basilica holds the Madonna of Loreto, famous for the dirty feet of the kneeling pilgrims."
+      },
+      "address": "Piazza di Sant'Agostino, Roma",
+      "lat": 41.9007,
+      "lng": 12.4743,
+      "hours": {
+        "it": "Tutti i giorni 7:30–12:00 e 16:00–19:30",
+        "en": "Daily 7:30am–12pm and 4–7:30pm"
+      },
+      "admission": {
+        "it": "Ingresso libero · contenuti app con Caravaggio Pass",
+        "en": "Free entry · app content with Caravaggio Pass"
+      },
+      "accessibility": {
+        "it": "Scalinata d'accesso",
+        "en": "Stairway access"
+      },
+      "floors": [
+        "Navata"
+      ],
+      "indoorMap": false,
+      "image": "assets/images/roma/venues/sant-agostino.jpg",
+      "phone": null,
+      "email": null,
+      "services": [],
+      "accessFeatures": [
+        {
+          "type": "guide_dogs"
+        },
+        {
+          "type": "seating"
+        }
+      ]
+    },
+    {
+      "id": "barberini",
+      "type": "museum",
+      "name": "Palazzo Barberini",
+      "short": {
+        "it": "Gallerie Nazionali d'Arte Antica",
+        "en": "National Galleries of Ancient Art"
+      },
+      "description": {
+        "it": "Il palazzo barocco ospita le Gallerie Nazionali d'Arte Antica. Tra i capolavori, Giuditta e Oloferne e il Narciso, emblemi della tensione drammatica e della riflessione sullo sguardo.",
+        "en": "The Baroque palace hosts the National Galleries of Ancient Art, including Judith Beheading Holofernes and Narcissus."
+      },
+      "address": "Via delle Quattro Fontane 13, Roma",
+      "lat": 41.9034,
+      "lng": 12.4904,
+      "hours": {
+        "it": "Mar–Dom 10:00–19:00",
+        "en": "Tue–Sun 10am–7pm"
+      },
+      "admission": {
+        "it": "Incluso nel Caravaggio Pass",
+        "en": "Included in the Caravaggio Pass"
+      },
+      "accessibility": {
+        "it": "Accessibile",
+        "en": "Accessible"
+      },
+      "floors": [
+        "Piano terra",
+        "Piano nobile"
+      ],
+      "indoorMap": false,
+      "image": "assets/images/roma/venues/barberini.jpg",
+      "phone": null,
+      "email": null,
+      "services": [],
+      "accessFeatures": [
+        {
+          "type": "step_free"
+        },
+        {
+          "type": "lift"
+        },
+        {
+          "type": "accessible_wc"
+        },
+        {
+          "type": "wheelchair_loan"
+        },
+        {
+          "type": "guide_dogs"
+        },
+        {
+          "type": "hearing_loop",
+          "note": "Alla biglietteria"
+        }
+      ]
+    },
+    {
+      "id": "capitolini",
+      "type": "museum",
+      "name": "Musei Capitolini",
+      "short": {
+        "it": "La Buona ventura e il San Giovanni Battista",
+        "en": "The Fortune Teller and Saint John the Baptist"
+      },
+      "description": {
+        "it": "Il più antico museo pubblico al mondo. Nella Pinacoteca si trovano la Buona ventura, scena di genere della prima attività romana, e il giovane San Giovanni Battista.",
+        "en": "The world's oldest public museum. Its picture gallery holds The Fortune Teller and the young Saint John the Baptist."
+      },
+      "address": "Piazza del Campidoglio 1, Roma",
+      "lat": 41.893,
+      "lng": 12.4828,
+      "hours": {
+        "it": "Tutti i giorni 9:30–19:30",
+        "en": "Daily 9:30am–7:30pm"
+      },
+      "admission": {
+        "it": "Incluso nel Caravaggio Pass",
+        "en": "Included in the Caravaggio Pass"
+      },
+      "accessibility": {
+        "it": "Accessibile",
+        "en": "Accessible"
+      },
+      "floors": [
+        "Pinacoteca – secondo piano"
+      ],
+      "indoorMap": false,
+      "image": "assets/images/roma/venues/capitolini.jpg",
+      "phone": null,
+      "email": null,
+      "services": [],
+      "accessFeatures": [
+        {
+          "type": "step_free",
+          "note": "Ingresso da piazza del Campidoglio"
+        },
+        {
+          "type": "lift"
+        },
+        {
+          "type": "accessible_wc"
+        },
+        {
+          "type": "guide_dogs"
+        },
+        {
+          "type": "tactile"
+        }
+      ]
+    },
+    {
+      "id": "doria-pamphilj",
+      "type": "palace",
+      "name": "Galleria Doria Pamphilj",
+      "short": {
+        "it": "Riposo durante la fuga in Egitto e Maddalena",
+        "en": "Rest on the Flight into Egypt and Magdalene"
+      },
+      "description": {
+        "it": "Collezione privata in un palazzo su Via del Corso. Conserva due opere giovanili in cui la stessa modella presta il volto alla Vergine e alla Maddalena.",
+        "en": "A private collection on Via del Corso with two early works sharing the same model for the Virgin and the Magdalene."
+      },
+      "address": "Via del Corso 305, Roma",
+      "lat": 41.898,
+      "lng": 12.4813,
+      "hours": {
+        "it": "Tutti i giorni 9:00–19:00",
+        "en": "Daily 9am–7pm"
+      },
+      "admission": {
+        "it": "Riduzione con Caravaggio Pass",
+        "en": "Discount with Caravaggio Pass"
+      },
+      "accessibility": {
+        "it": "Accessibile",
+        "en": "Accessible"
+      },
+      "floors": [
+        "Piano nobile"
+      ],
+      "indoorMap": false,
+      "image": "assets/images/roma/venues/doria-pamphilj.jpg",
+      "phone": null,
+      "email": null,
+      "services": [],
+      "accessFeatures": [
+        {
+          "type": "lift",
+          "note": "Ascensore di piccole dimensioni"
+        },
+        {
+          "type": "accessible_wc"
+        },
+        {
+          "type": "guide_dogs"
+        }
+      ]
+    },
+    {
+      "id": "corsini",
+      "type": "museum",
+      "name": "Galleria Corsini",
+      "short": {
+        "it": "Il San Giovanni Battista malinconico",
+        "en": "The melancholic Saint John the Baptist"
+      },
+      "description": {
+        "it": "A Trastevere, la quadreria settecentesca del palazzo Corsini custodisce un San Giovanni Battista dal tono cupo e meditativo.",
+        "en": "In Trastevere, the 18th-century Corsini picture gallery holds a dark, meditative Saint John the Baptist."
+      },
+      "address": "Via della Lungara 10, Roma",
+      "lat": 41.8937,
+      "lng": 12.4672,
+      "hours": {
+        "it": "Mer–Lun 10:00–18:00",
+        "en": "Wed–Mon 10am–6pm"
+      },
+      "admission": {
+        "it": "Incluso nel Caravaggio Pass",
+        "en": "Included in the Caravaggio Pass"
+      },
+      "accessibility": {
+        "it": "Accessibile",
+        "en": "Accessible"
+      },
+      "floors": [
+        "Primo piano"
+      ],
+      "indoorMap": false,
+      "image": "assets/images/roma/venues/corsini.jpg",
+      "phone": null,
+      "email": null,
+      "services": [],
+      "accessFeatures": [
+        {
+          "type": "step_free"
+        },
+        {
+          "type": "lift"
+        },
+        {
+          "type": "guide_dogs"
+        },
+        {
+          "type": "seating"
+        }
+      ]
+    }
+  ],
+  "exhibitions": [
+    {
+      "id": "caravaggio-roma",
+      "title": {
+        "it": "Caravaggio a Roma",
+        "en": "Caravaggio in Rome"
+      },
+      "subtitle": {
+        "it": "Luce, ombra e città",
+        "en": "Light, shadow and the city"
+      },
+      "description": {
+        "it": "Una mostra diffusa che non sposta le opere ma accompagna il visitatore nei luoghi dove Caravaggio le ha pensate e dove ancora oggi si trovano: chiese, palazzi e musei del centro storico. Un unico biglietto, un'audioguida per ogni opera e itinerari a piedi tra le sedi.\n\nIl percorso segue la carriera romana del pittore: dalle tele di genere per i collezionisti privati alle grandi commissioni nelle cappelle, fino alle opere dipinte poco prima della fuga del 1606.",
+        "en": "A city-wide exhibition that does not move the works but takes visitors to the places where Caravaggio conceived them and where they still hang: churches, palaces and museums in the historic centre. One ticket, an audio guide for every work and walking routes between venues."
+      },
+      "kind": "temporary",
+      "featured": true,
+      "startDate": "2026-10-15",
+      "endDate": "2027-02-28",
+      "curator": "Comitato scientifico (fittizio)",
+      "image": "assets/images/roma/artworks/vocazione-matteo.jpg",
+      "venueIds": [
+        "scuderie",
+        "borghese",
+        "san-luigi",
+        "santa-maria-popolo",
+        "sant-agostino",
+        "barberini",
+        "capitolini",
+        "doria-pamphilj",
+        "corsini"
+      ],
+      "itineraryIds": [
+        "capolavori",
+        "campo-marzio",
+        "famiglie"
+      ],
+      "sections": [
+        {
+          "title": {
+            "it": "Alle Scuderie: gli anni romani dai musei del mondo",
+            "en": "At the Scuderie: the Roman years from museums worldwide"
+          },
+          "artworkIds": [
+            "canestra-frutta",
+            "bacco-uffizi",
+            "medusa",
+            "bari",
+            "suonatore-liuto",
+            "ragazzo-ramarro",
+            "marta-maddalena",
+            "santa-caterina",
+            "amor-vincit",
+            "cena-emmaus-londra",
+            "incredulita-tommaso",
+            "cattura-cristo",
+            "sacrificio-isacco",
+            "deposizione",
+            "morte-vergine"
+          ]
+        },
+        {
+          "title": {
+            "it": "Alle Scuderie: dopo la fuga",
+            "en": "At the Scuderie: after the flight"
+          },
+          "artworkIds": [
+            "cena-emmaus",
+            "flagellazione",
+            "salome",
+            "ecce-homo",
+            "martirio-orsola"
+          ]
+        },
+        {
+          "title": {
+            "it": "Gli esordi",
+            "en": "Early years"
+          },
+          "artworkIds": [
+            "bacchino-malato",
+            "ragazzo-canestra",
+            "buona-ventura",
+            "riposo-fuga",
+            "maddalena-penitente"
+          ]
+        },
+        {
+          "title": {
+            "it": "Le grandi commissioni",
+            "en": "Major commissions"
+          },
+          "artworkIds": [
+            "vocazione-matteo",
+            "martirio-matteo",
+            "matteo-angelo",
+            "conversione-paolo",
+            "crocifissione-pietro",
+            "giuditta-oloferne"
+          ]
+        },
+        {
+          "title": {
+            "it": "Gli ultimi anni romani e oltre",
+            "en": "Last Roman years and beyond"
+          },
+          "artworkIds": [
+            "madonna-pellegrini",
+            "madonna-palafrenieri",
+            "san-girolamo",
+            "battista-capitolini",
+            "battista-corsini",
+            "narciso",
+            "davide-golia"
+          ]
+        }
+      ],
+      "freeArtworkIds": [
+        "bacco-uffizi",
+        "medusa",
+        "bari"
+      ]
+    }
+  ],
+  "artworks": [
+    {
+      "id": "canestra-frutta",
+      "guideNumber": 1,
+      "title": {
+        "it": "Canestra di frutta",
+        "en": "Basket of Fruit"
+      },
+      "artistId": "caravaggio",
+      "year": "1597–1600 ca.",
+      "technique": "Olio su tela",
+      "dimensions": "31 × 47 cm",
+      "venueId": "scuderie",
+      "location": "Sala 1 · prestito dalla Pinacoteca Ambrosiana, Milano",
+      "floor": "Primo piano",
+      "mapX": 0.115,
+      "mapY": 0.613,
+      "qr": "CR-SQ-CANESTRA",
+      "highlight": false,
+      "description": {
+        "it": "Una natura morta senza figure, posata sul bordo del quadro come su una mensola. Foglie secche e frutti bacati ricordano che la bellezza è fragile.",
+        "en": "A still life perched on the picture's edge; withered leaves and worm-eaten fruit recall the fragility of beauty."
+      },
+      "image": "assets/images/roma/artworks/canestra-frutta.jpg",
+      "context": "Il quadro apparteneva al cardinale Federico Borromeo, arcivescovo di Milano, che lo donò alla Biblioteca Ambrosiana da lui fondata. È considerato uno dei primi esempi di natura morta autonoma della pittura italiana.",
+      "tags": [
+        "natura-morta",
+        "prestito"
+      ],
+      "alt": "Una cesta di vimini colma di frutta, mele, fichi, uva bianca e nera, poggia sul bordo di un ripiano contro un fondo chiaro e uniforme. Alcune foglie sono secche e una mela è bacata.",
+      "tactile": "replica",
+      "tactileNote": {
+        "it": "Riproduzione in resina a grandezza naturale, con didascalia in braille.",
+        "en": "Life-size resin replica with a braille label."
+      },
+      "audio": {
+        "durationSec": 30,
+        "languages": [
+          "it",
+          "en"
+        ]
+      },
+      "onsite": []
+    },
+    {
+      "id": "bacco-uffizi",
+      "guideNumber": 2,
+      "title": {
+        "it": "Bacco",
+        "en": "Bacchus"
+      },
+      "artistId": "caravaggio",
+      "year": "1596–1597 ca.",
+      "technique": "Olio su tela",
+      "dimensions": "95 × 85 cm",
+      "venueId": "scuderie",
+      "location": "Sala 1 · prestito dalle Gallerie degli Uffizi, Firenze",
+      "floor": "Primo piano",
+      "mapX": 0.305,
+      "mapY": 0.613,
+      "qr": "CR-SQ-BACCO-UF",
+      "highlight": true,
+      "description": {
+        "it": "Il dio del vino è un ragazzo travestito che ci porge il calice. Nel riflesso della caraffa alcuni studiosi hanno individuato un minuscolo autoritratto del pittore.",
+        "en": "The wine god is a dressed-up boy offering us his goblet; a tiny self-portrait may hide in the carafe's reflection."
+      },
+      "image": "assets/images/roma/artworks/bacco-uffizi.jpg",
+      "context": "Il dipinto fu probabilmente un dono del cardinale Del Monte al granduca Ferdinando I de' Medici. Dimenticato per secoli, venne ritrovato nei depositi degli Uffizi nel 1913: da allora è una delle immagini simbolo del giovane Caravaggio.",
+      "tags": [
+        "mito",
+        "profano",
+        "prestito"
+      ],
+      "alt": "Un giovane dalle guance rosse, coronato di foglie di vite, è semisdraiato su un letto con un drappo bianco sulla spalla e offre un calice di vino. Davanti a lui una fruttiera e una caraffa.",
+      "audio": {
+        "durationSec": 30,
+        "languages": [
+          "it",
+          "en"
+        ]
+      },
+      "onsite": [
+        {
+          "type": "images",
+          "title": {
+            "it": "L'autoritratto nascosto",
+            "en": "The hidden self-portrait"
+          },
+          "description": {
+            "it": "Ingrandimento ad altissima risoluzione della caraffa.",
+            "en": "Ultra-high-resolution detail of the carafe."
+          }
+        }
+      ]
+    },
+    {
+      "id": "medusa",
+      "guideNumber": 3,
+      "title": {
+        "it": "Testa di Medusa",
+        "en": "Medusa"
+      },
+      "artistId": "caravaggio",
+      "year": "1597–1598",
+      "technique": "Olio su tela applicata a scudo",
+      "dimensions": "60 × 55 cm",
+      "venueId": "scuderie",
+      "location": "Sala 1 · prestito dalle Gallerie degli Uffizi, Firenze",
+      "floor": "Primo piano",
+      "mapX": 0.115,
+      "mapY": 0.738,
+      "qr": "CR-SQ-MEDUSA",
+      "highlight": true,
+      "description": {
+        "it": "Dipinta su uno scudo da parata, la Gorgone urla nell'istante in cui viene decapitata. La superficie convessa sembra piatta e la testa pare sporgere verso chi guarda.",
+        "en": "Painted on a parade shield, the Gorgon screams at the moment of beheading; the convex surface reads as flat."
+      },
+      "image": "assets/images/roma/artworks/medusa.jpg",
+      "context": "Lo scudo fu commissionato dal cardinale Del Monte come regalo per Ferdinando I de' Medici, che lo collocò nella sua armeria. La Medusa, che pietrificava chi la guardava, diventava così un emblema del potere del principe sui nemici.",
+      "tags": [
+        "mito",
+        "prestito"
+      ],
+      "alt": "Su uno scudo rotondo e convesso la testa di Medusa urla con la bocca spalancata e gli occhi sbarrati; al posto dei capelli si torcono serpenti, dal collo tagliato sgorga sangue.",
+      "easyRead": "Medusa è un mostro delle storie antiche.\nAl posto dei capelli ha i serpenti.\nChi la guardava diventava di pietra.\nUn eroe le ha tagliato la testa.\nIl pittore l'ha dipinta su uno scudo rotondo.\nLa bocca è aperta: Medusa urla.",
+      "audioDescription": {
+        "durationSec": 70,
+        "languages": [
+          "it"
+        ],
+        "transcript": "Lo scudo è rotondo, largo circa mezzo metro, e la superficie è convessa: sembra che la testa sporga verso di te. Al centro c'è il volto di Medusa, giovane, con la bocca spalancata in un urlo e gli occhi sgranati. Al posto dei capelli si attorcigliano una dozzina di serpenti verdi e bruni, che si mordono e si intrecciano. Il collo è appena stato tagliato e da lì escono fiotti di sangue rosso scuro. Lo sfondo è verde chiaro, liscio, e la luce viene da sinistra, proiettando un'ombra sul bordo dello scudo. Il volto di Medusa sarebbe quello del pittore stesso, ripreso allo specchio."
+      },
+      "tactile": "replica",
+      "tactileNote": {
+        "it": "Copia dello scudo da toccare: si sentono il rilievo del volto e i serpenti.",
+        "en": "Touchable copy of the shield: you can feel the face and the snakes in relief."
+      },
+      "audio": {
+        "durationSec": 30,
+        "languages": [
+          "it",
+          "en"
+        ]
+      },
+      "onsite": [
+        {
+          "type": "ar",
+          "title": {
+            "it": "Lo scudo in 3D",
+            "en": "The shield in 3D"
+          },
+          "description": {
+            "it": "Ruota lo scudo e osserva la curvatura reale.",
+            "en": "Rotate the shield to see its real curvature."
+          },
+          "alternative": {
+            "it": "Il modello mostra lo scudo di profilo: è convesso, come uno scudo da parata. Caravaggio ha dipinto il volto di Medusa in modo che sembri sporgere verso chi guarda, mentre la superficie in realtà si allontana. La bocca è spalancata in un grido, il sangue scende dal collo e i serpenti si attorcigliano intorno alla testa.",
+            "en": "The model shows the shield from the side: it is convex, like a parade shield. Caravaggio painted Medusa's face so that it seems to come towards the viewer, while the surface actually curves away. The mouth is wide open in a scream, blood runs down from the neck and snakes coil around the head."
+          }
+        }
+      ]
+    },
+    {
+      "id": "cena-emmaus",
+      "guideNumber": 16,
+      "title": {
+        "it": "Cena in Emmaus",
+        "en": "Supper at Emmaus"
+      },
+      "artistId": "caravaggio",
+      "year": "1606",
+      "technique": "Olio su tela",
+      "dimensions": "141 × 175 cm",
+      "venueId": "scuderie",
+      "location": "Sala 6 · prestito dalla Pinacoteca di Brera, Milano",
+      "floor": "Secondo piano",
+      "mapX": 0.115,
+      "mapY": 0.238,
+      "qr": "CR-SQ-CENA-EMM",
+      "highlight": true,
+      "description": {
+        "it": "Dipinta subito dopo la fuga da Roma: rispetto alla versione giovanile di Londra la scena è più cupa e trattenuta, i gesti si riducono e la luce si fa raccolta.",
+        "en": "Painted just after fleeing Rome: darker and more restrained than the earlier London version."
+      },
+      "image": "assets/images/roma/artworks/cena-emmaus.jpg",
+      "context": "Dopo la fuga del 1606 Caravaggio si rifugia nei feudi della famiglia Colonna, a sud di Roma, ed è lì che dipinge questa tela. Rispetto alla versione giovanile di Londra, esposta qui accanto, il racconto diventa più povero, notturno e interiore.",
+      "tags": [
+        "sacro",
+        "prestito"
+      ],
+      "alt": "Cristo, con la barba, benedice il pane seduto a una tavola apparecchiata in penombra; due discepoli e due servitori lo osservano attorno al tavolo, i volti illuminati da una luce laterale.",
+      "tactile": "relief",
+      "audio": {
+        "durationSec": 30,
+        "languages": [
+          "it",
+          "en"
+        ]
+      },
+      "onsite": [
+        {
+          "type": "video",
+          "title": {
+            "it": "Due cene a confronto",
+            "en": "Two suppers compared"
+          },
+          "description": {
+            "it": "Video di 3 minuti con la versione della National Gallery.",
+            "en": "3-minute video comparing the National Gallery version."
+          }
+        }
+      ]
+    },
+    {
+      "id": "flagellazione",
+      "guideNumber": 17,
+      "title": {
+        "it": "Flagellazione di Cristo",
+        "en": "The Flagellation of Christ"
+      },
+      "artistId": "caravaggio",
+      "year": "1607",
+      "technique": "Olio su tela",
+      "dimensions": "286 × 213 cm",
+      "venueId": "scuderie",
+      "location": "Sala 6 · prestito dal Museo di Capodimonte, Napoli",
+      "floor": "Secondo piano",
+      "mapX": 0.305,
+      "mapY": 0.238,
+      "qr": "CR-SQ-FLAGELLA",
+      "highlight": false,
+      "description": {
+        "it": "Pala napoletana in cui i corpi emergono da un buio profondo. Il Cristo, quasi una scultura classica, è stretto tra due aguzzini colti nel pieno dello sforzo.",
+        "en": "A Neapolitan altarpiece where bodies emerge from deep darkness around a sculptural Christ."
+      },
+      "image": "assets/images/roma/artworks/flagellazione.jpg",
+      "context": "A Napoli, dove arriva nell'autunno del 1606, il pittore trova subito committenti importanti. La tela fu dipinta per la cappella della famiglia de Franchis nella chiesa di San Domenico Maggiore ed è oggi conservata al Museo di Capodimonte.",
+      "tags": [
+        "sacro",
+        "martirio",
+        "prestito"
+      ],
+      "alt": "Cristo, seminudo e legato a una colonna, si piega sotto la luce; tre aguzzini in penombra lo stringono e preparano i flagelli.",
+      "audio": {
+        "durationSec": 30,
+        "languages": [
+          "it"
+        ]
+      },
+      "onsite": [
+        {
+          "type": "video",
+          "title": {
+            "it": "Dietro le quinte",
+            "en": "Behind the scenes"
+          },
+          "description": {
+            "it": "Il curatore racconta come l'opera è arrivata in mostra.",
+            "en": "The curator explains how the work came to the exhibition."
+          }
+        }
+      ]
+    },
+    {
+      "id": "bari",
+      "guideNumber": 4,
+      "title": {
+        "it": "I bari",
+        "en": "The Cardsharps"
+      },
+      "artistId": "caravaggio",
+      "year": "1594 ca.",
+      "technique": "Olio su tela",
+      "dimensions": "94 × 131 cm",
+      "venueId": "scuderie",
+      "location": "Sala 2 · prestito immaginario · Kimbell Art Museum, Fort Worth",
+      "floor": "Primo piano",
+      "mapX": 0.115,
+      "mapY": 0.363,
+      "qr": "CR-SQ-BARI",
+      "highlight": true,
+      "description": "Un giovane elegante gioca a carte, ignaro dell'imbroglio: alle sue spalle un complice gli spia la mano e segnala con le dita, mentre l'altro baro nasconde una carta dietro la schiena. Il pittore costruisce la scena come un piccolo teatro.",
+      "image": "assets/images/roma/artworks/bari.jpg",
+      "context": "Fu probabilmente il primo quadro acquistato dal cardinale Francesco Maria del Monte, che accolse il pittore nel suo palazzo. L'opera ebbe un successo enorme e venne copiata decine di volte, lanciando la moda delle scene di genere caravaggesche.",
+      "tags": [
+        "genere",
+        "profano",
+        "prestito"
+      ],
+      "alt": "Tre figure attorno a un tavolo da gioco: un ragazzo elegante osserva le carte, mentre un giovane baro nasconde una carta dietro la schiena e un uomo con guanti bucati gli fa segno da dietro.",
+      "audio": {
+        "durationSec": 30,
+        "languages": [
+          "it",
+          "en"
+        ]
+      },
+      "onsite": []
+    },
+    {
+      "id": "suonatore-liuto",
+      "guideNumber": 5,
+      "title": {
+        "it": "Suonatore di liuto",
+        "en": "The Lute Player"
+      },
+      "artistId": "caravaggio",
+      "year": "1596 ca.",
+      "technique": "Olio su tela",
+      "dimensions": "94 × 119 cm",
+      "venueId": "scuderie",
+      "location": "Sala 2 · prestito immaginario · Museo dell'Ermitage, San Pietroburgo",
+      "floor": "Primo piano",
+      "mapX": 0.305,
+      "mapY": 0.363,
+      "qr": "CR-SQ-SUONATOR",
+      "highlight": false,
+      "description": "Un giovane dalle labbra socchiuse canta accompagnandosi al liuto, davanti a un vaso di fiori e a della frutta. Sul tavolo uno spartito leggibile: sono madrigali d'amore, dipinti con tale precisione che i musicologi hanno potuto identificarli.",
+      "image": "assets/images/roma/artworks/suonatore-liuto.jpg",
+      "context": "Il quadro appartenne al marchese Vincenzo Giustiniani, banchiere e grande collezionista, vicino di palazzo del cardinale Del Monte. Nella Roma di fine Cinquecento la musica da camera era un passatempo raffinato dei circoli aristocratici ed ecclesiastici.",
+      "tags": [
+        "genere",
+        "musica",
+        "profano",
+        "prestito"
+      ],
+      "alt": "Un giovane dai capelli scuri suona il liuto seduto a un tavolo con spartiti aperti, un violino, un vaso di fiori e frutta. Ha la bocca socchiusa, come se cantasse.",
+      "audio": {
+        "durationSec": 30,
+        "languages": [
+          "it",
+          "en"
+        ]
+      },
+      "onsite": []
+    },
+    {
+      "id": "ragazzo-ramarro",
+      "guideNumber": 6,
+      "title": {
+        "it": "Ragazzo morso da un ramarro",
+        "en": "Boy Bitten by a Lizard"
+      },
+      "artistId": "caravaggio",
+      "year": "1596 ca.",
+      "technique": "Olio su tela",
+      "dimensions": "65,8 × 52,3 cm",
+      "venueId": "scuderie",
+      "location": "Sala 2 · prestito immaginario · Fondazione Roberto Longhi, Firenze",
+      "floor": "Primo piano",
+      "mapX": 0.115,
+      "mapY": 0.488,
+      "qr": "CR-SQ-RAGAZZO-",
+      "highlight": false,
+      "description": "Il ragazzo ritrae la mano di scatto: un piccolo ramarro, nascosto tra la frutta, lo ha appena morso. Caravaggio ferma l'istante della sorpresa e del dolore, e nel vaso di vetro dipinge il riflesso della finestra dello studio.",
+      "image": "assets/images/roma/artworks/ragazzo-ramarro.jpg",
+      "context": "Il biografo Giovanni Baglione cita il quadro tra le prime opere vendute dal pittore. Ne esistono due versioni, questa e quella della National Gallery di Londra; la tela fiorentina appartenne a Roberto Longhi, lo storico dell'arte che più contribuì alla riscoperta di Caravaggio.",
+      "tags": [
+        "genere",
+        "profano",
+        "prestito"
+      ],
+      "alt": "Un ragazzo con una rosa tra i capelli ritrae di scatto la mano e fa una smorfia di dolore: un piccolo ramarro gli ha morso un dito. Sul tavolo frutta e un vaso di vetro con l'acqua.",
+      "audio": {
+        "durationSec": 30,
+        "languages": [
+          "it",
+          "en"
+        ]
+      },
+      "onsite": [
+        {
+          "type": "ar",
+          "title": {
+            "it": "Il dipinto prende vita",
+            "en": "The painting comes alive"
+          },
+          "description": {
+            "it": "In realtà aumentata: inquadra l'opera e scopri i livelli nascosti.",
+            "en": "In augmented reality: frame the work and reveal its hidden layers."
+          },
+          "alternative": {
+            "it": "Inquadrando «Ragazzo morso da un ramarro» con la fotocamera, sopra l'immagine compaiono segni e brevi spiegazioni sui dettagli più importanti: dove guardare, cosa rappresentano e come sono stati realizzati. Gli stessi dettagli sono descritti nella guida dell'opera (anche in audiodescrizione, dove c'è).",
+            "en": "When you frame “Boy Bitten by a Lizard” with the camera, marks and short explanations appear over the image, pointing out the key details: where to look, what they show and how they were made. The same details are described in the work's guide (also as audio description, where available)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "marta-maddalena",
+      "guideNumber": 7,
+      "title": {
+        "it": "Marta e Maria Maddalena",
+        "en": "Martha and Mary Magdalene"
+      },
+      "artistId": "caravaggio",
+      "year": "1598 ca.",
+      "technique": "Olio e tempera su tela",
+      "dimensions": "100 × 134,5 cm",
+      "venueId": "scuderie",
+      "location": "Sala 3 · prestito immaginario · Detroit Institute of Arts",
+      "floor": "Primo piano",
+      "mapX": 0.115,
+      "mapY": 0.113,
+      "qr": "CR-SQ-MARTA-MA",
+      "highlight": false,
+      "description": "Marta, in ombra, conta sulle dita gli argomenti per convincere la sorella a cambiare vita. Maddalena, vestita con lusso, tiene un fiore d'arancio e uno specchio convesso: la luce sul suo viso annuncia la conversione.",
+      "image": "assets/images/roma/artworks/marta-maddalena.jpg",
+      "context": "Per le figure femminili dei primi anni romani Caravaggio usava spesso le stesse modelle, giovani donne della città che posavano per più pittori. Il quadro passò per diverse collezioni europee prima di arrivare negli Stati Uniti nel Novecento.",
+      "tags": [
+        "sacro",
+        "prestito"
+      ],
+      "alt": "Due donne a mezza figura: Maddalena, vestita con eleganza, tiene uno specchio convesso e un fiore; Marta, in abiti scuri e chinata verso di lei, conta sulle dita i suoi argomenti.",
+      "audio": {
+        "durationSec": 30,
+        "languages": [
+          "it",
+          "en"
+        ]
+      },
+      "onsite": []
+    },
+    {
+      "id": "santa-caterina",
+      "guideNumber": 8,
+      "title": {
+        "it": "Santa Caterina d'Alessandria",
+        "en": "Saint Catherine of Alexandria"
+      },
+      "artistId": "caravaggio",
+      "year": "1598 ca.",
+      "technique": "Olio su tela",
+      "dimensions": "173 × 133 cm",
+      "venueId": "scuderie",
+      "location": "Sala 3 · prestito immaginario · Museo Nacional Thyssen-Bornemisza, Madrid",
+      "floor": "Primo piano",
+      "mapX": 0.305,
+      "mapY": 0.113,
+      "qr": "CR-SQ-SANTA-CA",
+      "highlight": false,
+      "description": "La santa, in un abito di velluto scuro, si appoggia alla ruota chiodata del suo martirio, spezzata e rivolta verso di noi. Tiene la spada e la palma: una figura regale che sembra posare in studio, illuminata da una luce radente.",
+      "image": "assets/images/roma/artworks/santa-caterina.jpg",
+      "context": "La tela fu dipinta per il cardinale Del Monte e rimase nel suo palazzo fino alla morte del prelato. È una delle prime opere in cui Caravaggio sperimenta lo sfondo completamente buio, che diventerà la sua cifra.",
+      "tags": [
+        "sacro",
+        "martirio",
+        "prestito"
+      ],
+      "alt": "Una giovane donna in un ricco abito scuro, inginocchiata su un cuscino rosso, si appoggia a una ruota spezzata e chiodata e tiene una spada sottile; guarda verso di noi.",
+      "audio": {
+        "durationSec": 30,
+        "languages": [
+          "it",
+          "en"
+        ]
+      },
+      "onsite": []
+    },
+    {
+      "id": "amor-vincit",
+      "guideNumber": 9,
+      "title": {
+        "it": "Amor vincit omnia",
+        "en": "Amor Vincit Omnia"
+      },
+      "artistId": "caravaggio",
+      "year": "1602",
+      "technique": "Olio su tela",
+      "dimensions": "156 × 113 cm",
+      "venueId": "scuderie",
+      "location": "Sala 3 · prestito immaginario · Gemäldegalerie, Berlino",
+      "floor": "Primo piano",
+      "mapX": 0.115,
+      "mapY": 0.238,
+      "qr": "CR-SQ-AMOR-VIN",
+      "highlight": true,
+      "description": "Un Cupido ragazzino, nudo e ridente, scavalca gli strumenti delle arti, della guerra e del sapere: violino, armatura, compasso, spartiti. Il titolo viene da Virgilio, l'amore vince tutto, e il dipinto lo dimostra con insolente evidenza.",
+      "image": "assets/images/roma/artworks/amor-vincit.jpg",
+      "context": "Fu dipinto per il marchese Vincenzo Giustiniani, che secondo il pittore tedesco Joachim von Sandrart lo teneva coperto da una tenda verde, mostrandolo agli ospiti solo alla fine della visita. Divenne il pezzo più celebre della sua raccolta.",
+      "tags": [
+        "mito",
+        "musica",
+        "profano",
+        "prestito"
+      ],
+      "alt": "Un fanciullo nudo con ali di aquila, sorridente, scavalca un tavolo su cui sono sparsi strumenti musicali, spartiti, una corazza, una corona e strumenti di misura.",
+      "audio": {
+        "durationSec": 30,
+        "languages": [
+          "it",
+          "en"
+        ]
+      },
+      "onsite": [
+        {
+          "type": "video",
+          "title": {
+            "it": "Dietro le quinte",
+            "en": "Behind the scenes"
+          },
+          "description": {
+            "it": "Il curatore racconta come l'opera è arrivata in mostra.",
+            "en": "The curator explains how the work came to the exhibition."
+          }
+        }
+      ]
+    },
+    {
+      "id": "cena-emmaus-londra",
+      "guideNumber": 10,
+      "title": {
+        "it": "Cena in Emmaus",
+        "en": "Supper at Emmaus"
+      },
+      "artistId": "caravaggio",
+      "year": "1601",
+      "technique": "Olio e tempera su tela",
+      "dimensions": "141 × 196,2 cm",
+      "venueId": "scuderie",
+      "location": "Sala 4 · prestito immaginario · National Gallery, Londra",
+      "floor": "Primo piano",
+      "mapX": 0.695,
+      "mapY": 0.144,
+      "qr": "CR-SQ-CENA-EMM-LONDRA",
+      "highlight": true,
+      "description": "Cristo risorto, giovane e senza barba, benedice il pane e i due discepoli lo riconoscono di colpo: uno spalanca le braccia, l'altro sta per alzarsi. Sul bordo del tavolo la cesta di frutta sembra sul punto di cadere verso di noi.",
+      "image": "assets/images/roma/artworks/cena-emmaus-londra.jpg",
+      "context": "Il quadro fu commissionato da Ciriaco Mattei, che pagò il pittore nel 1602. Esposto accanto alla versione di Brera del 1606, permette di vedere in una sola sala come cambia lo stile di Caravaggio prima e dopo la fuga da Roma.",
+      "tags": [
+        "sacro",
+        "natura-morta",
+        "prestito"
+      ],
+      "alt": "Cristo giovane e senza barba benedice il cibo a una tavola con pane, pollo e una cesta di frutta in bilico sul bordo; un discepolo spalanca le braccia, l'altro sta per alzarsi.",
+      "audio": {
+        "durationSec": 30,
+        "languages": [
+          "it",
+          "en"
+        ]
+      },
+      "onsite": []
+    },
+    {
+      "id": "incredulita-tommaso",
+      "guideNumber": 11,
+      "title": {
+        "it": "Incredulità di San Tommaso",
+        "en": "The Incredulity of Saint Thomas"
+      },
+      "artistId": "caravaggio",
+      "year": "1601–1602",
+      "technique": "Olio su tela",
+      "dimensions": "107 × 146 cm",
+      "venueId": "scuderie",
+      "location": "Sala 4 · prestito immaginario · Bildergalerie, Potsdam",
+      "floor": "Primo piano",
+      "mapX": 0.885,
+      "mapY": 0.144,
+      "qr": "CR-SQ-INCREDUL",
+      "highlight": false,
+      "description": "Tommaso infila il dito nella ferita del costato di Cristo, che gli guida la mano. Le quattro teste formano una croce attorno al gesto, e le fronti aggrottate degli apostoli traducono il dubbio in fatica fisica.",
+      "image": "assets/images/roma/artworks/incredulita-tommaso.jpg",
+      "context": "Anche questa tela fu dipinta per la collezione di Vincenzo Giustiniani. Fu una delle invenzioni più copiate del Seicento: il gesto crudo e diretto colpì i pittori di tutta Europa, che lo riprodussero in decine di varianti.",
+      "tags": [
+        "sacro",
+        "prestito"
+      ],
+      "alt": "Tommaso, chinato con la fronte aggrottata, infila il dito nella ferita sul fianco di Cristo, che gli guida la mano; altri due apostoli si sporgono a guardare da vicino.",
+      "audio": {
+        "durationSec": 30,
+        "languages": [
+          "it",
+          "en"
+        ]
+      },
+      "onsite": []
+    },
+    {
+      "id": "cattura-cristo",
+      "guideNumber": 12,
+      "title": {
+        "it": "Cattura di Cristo",
+        "en": "The Taking of Christ"
+      },
+      "artistId": "caravaggio",
+      "year": "1602",
+      "technique": "Olio su tela",
+      "dimensions": "133,5 × 169,5 cm",
+      "venueId": "scuderie",
+      "location": "Sala 4 · prestito immaginario · National Gallery of Ireland, Dublino",
+      "floor": "Primo piano",
+      "mapX": 0.695,
+      "mapY": 0.331,
+      "qr": "CR-SQ-CATTURA-",
+      "highlight": true,
+      "description": "Giuda bacia Cristo mentre i soldati in armatura lo afferrano; a sinistra un discepolo fugge urlando. All'estrema destra un uomo solleva una lanterna per vedere meglio: è il pittore stesso, testimone e fonte di luce della scena.",
+      "image": "assets/images/roma/artworks/cattura-cristo.jpg",
+      "context": "Commissionato da Ciriaco Mattei, il quadro si era perso di vista per secoli. Fu riconosciuto nel 1990 in una residenza dei Gesuiti a Dublino, dove era appeso come copia: una delle scoperte più clamorose della storia dell'arte recente.",
+      "tags": [
+        "sacro",
+        "ritratto",
+        "prestito"
+      ],
+      "alt": "Una calca di figure in uno spazio stretto e buio: Giuda bacia Cristo, che intreccia le mani; soldati in armatura lucente lo afferrano e un uomo a destra alza una lanterna.",
+      "audio": {
+        "durationSec": 30,
+        "languages": [
+          "it",
+          "en"
+        ]
+      },
+      "onsite": []
+    },
+    {
+      "id": "sacrificio-isacco",
+      "guideNumber": 13,
+      "title": {
+        "it": "Sacrificio di Isacco",
+        "en": "The Sacrifice of Isaac"
+      },
+      "artistId": "caravaggio",
+      "year": "1603",
+      "technique": "Olio su tela",
+      "dimensions": "104 × 135 cm",
+      "venueId": "scuderie",
+      "location": "Sala 5 · prestito immaginario · Gallerie degli Uffizi, Firenze",
+      "floor": "Primo piano",
+      "mapX": 0.695,
+      "mapY": 0.519,
+      "qr": "CR-SQ-SACRIFIC",
+      "highlight": false,
+      "description": "Abramo tiene fermo il figlio e alza il coltello, quando l'angelo gli blocca il polso indicando l'ariete da sacrificare al suo posto. Il grido di Isacco, schiacciato sulla pietra, è uno dei volti più disperati dipinti da Caravaggio.",
+      "image": "assets/images/roma/artworks/sacrificio-isacco.jpg",
+      "context": "Il committente fu il giovane prelato Maffeo Barberini, che vent'anni dopo sarebbe diventato papa Urbano VIII. Sullo sfondo si apre un raro paesaggio con un borgo collinare, illuminato da una luce dorata di tramonto.",
+      "tags": [
+        "sacro",
+        "prestito"
+      ],
+      "alt": "Abramo tiene fermo il figlio Isacco, che urla con la guancia schiacciata su una pietra, e alza il coltello; un angelo gli afferra il polso e indica un montone. Sullo sfondo un paesaggio con un borgo.",
+      "audio": {
+        "durationSec": 30,
+        "languages": [
+          "it",
+          "en"
+        ]
+      },
+      "onsite": []
+    },
+    {
+      "id": "deposizione",
+      "guideNumber": 14,
+      "title": {
+        "it": "Deposizione",
+        "en": "The Entombment"
+      },
+      "artistId": "caravaggio",
+      "year": "1603–1604",
+      "technique": "Olio su tela",
+      "dimensions": "300 × 203 cm",
+      "venueId": "scuderie",
+      "location": "Sala 5 · prestito immaginario · Pinacoteca Vaticana",
+      "floor": "Primo piano",
+      "mapX": 0.885,
+      "mapY": 0.519,
+      "qr": "CR-SQ-DEPOSIZI",
+      "highlight": false,
+      "description": "Nicodemo e Giovanni calano il corpo di Cristo nel sepolcro, mentre tre donne esprimono il dolore in modi diversi: silenzio, pianto, grido. La pietra tombale, vista di spigolo, sembra uscire dal quadro verso l'altare.",
+      "image": "assets/images/roma/artworks/deposizione.jpg",
+      "context": "Il dipinto fu realizzato per la cappella Vittrice nella Chiesa Nuova degli Oratoriani. Portato a Parigi con le requisizioni napoleoniche, tornò a Roma dopo il 1815 e fu collocato nella Pinacoteca Vaticana.",
+      "tags": [
+        "sacro",
+        "prestito"
+      ],
+      "alt": "Il corpo di Cristo viene calato verso una lastra di pietra da due uomini; dietro, la Madre e due donne, una con le braccia alzate al cielo. Le figure formano una diagonale sul fondo scuro.",
+      "audio": {
+        "durationSec": 30,
+        "languages": [
+          "it",
+          "en"
+        ]
+      },
+      "onsite": []
+    },
+    {
+      "id": "morte-vergine",
+      "guideNumber": 15,
+      "title": {
+        "it": "Morte della Vergine",
+        "en": "Death of the Virgin"
+      },
+      "artistId": "caravaggio",
+      "year": "1604–1606",
+      "technique": "Olio su tela",
+      "dimensions": "369 × 245 cm",
+      "venueId": "scuderie",
+      "location": "Sala 5 · prestito immaginario · Musée du Louvre, Parigi",
+      "floor": "Primo piano",
+      "mapX": 0.695,
+      "mapY": 0.706,
+      "qr": "CR-SQ-MORTE-VE",
+      "highlight": true,
+      "description": "Maria giace con il ventre gonfio e i piedi nudi, circondata dagli apostoli in lacrime e dalla Maddalena piegata su una sedia. Un grande drappo rosso pende dall'alto come un sipario sulla scena più umana mai dedicata a questo tema.",
+      "image": "assets/images/roma/artworks/morte-vergine.jpg",
+      "context": "La tela fu rifiutata dai Carmelitani di Santa Maria della Scala, in Trastevere, scandalizzati dal realismo. Su consiglio di Pieter Paul Rubens la acquistò il duca di Mantova; poi passò al re d'Inghilterra Carlo I e infine alle collezioni reali francesi.",
+      "tags": [
+        "sacro",
+        "prestito"
+      ],
+      "alt": "La Madonna giace distesa con il ventre gonfio e un braccio abbandonato, in una stanza spoglia sotto un grande drappo rosso; attorno apostoli in lutto, in primo piano una donna piange seduta.",
+      "audio": {
+        "durationSec": 30,
+        "languages": [
+          "it",
+          "en"
+        ]
+      },
+      "onsite": []
+    },
+    {
+      "id": "salome",
+      "guideNumber": 18,
+      "title": {
+        "it": "Salomè con la testa del Battista",
+        "en": "Salome with the Head of John the Baptist"
+      },
+      "artistId": "caravaggio",
+      "year": "1607–1610 ca.",
+      "technique": "Olio su tela",
+      "dimensions": "91,5 × 106,7 cm",
+      "venueId": "scuderie",
+      "location": "Sala 6 · prestito immaginario · National Gallery, Londra",
+      "floor": "Secondo piano",
+      "mapX": 0.115,
+      "mapY": 0.613,
+      "qr": "CR-SQ-SALOME",
+      "highlight": false,
+      "description": "Salomè distoglie lo sguardo mentre riceve sul vassoio la testa del Battista; il carnefice la regge per i capelli e l'anziana serva osserva in silenzio. Tre età della vita e tre reazioni diverse davanti alla morte.",
+      "image": "assets/images/roma/artworks/salome.jpg",
+      "context": "Dopo la fuga da Roma Caravaggio torna più volte sul tema delle teste mozzate, quasi un'ossessione legata alla sua condanna. La datazione oscilla tra il primo soggiorno napoletano e gli ultimi mesi di vita.",
+      "tags": [
+        "sacro",
+        "martirio",
+        "prestito"
+      ],
+      "alt": "Salomè, voltata di lato, regge un vassoio su cui il carnefice depone per i capelli la testa del Battista; tra loro un'anziana serva unisce le mani. Fondo scuro.",
+      "audio": {
+        "durationSec": 30,
+        "languages": [
+          "it",
+          "en"
+        ]
+      },
+      "onsite": []
+    },
+    {
+      "id": "martirio-orsola",
+      "guideNumber": 20,
+      "title": {
+        "it": "Martirio di Sant'Orsola",
+        "en": "The Martyrdom of Saint Ursula"
+      },
+      "artistId": "caravaggio",
+      "year": "1610",
+      "technique": "Olio su tela",
+      "dimensions": "",
+      "venueId": "scuderie",
+      "location": "Sala 7 · prestito immaginario · Gallerie d'Italia, Napoli",
+      "floor": "Secondo piano",
+      "mapX": 0.885,
+      "mapY": 0.425,
+      "qr": "CR-SQ-MARTIRIO",
+      "highlight": false,
+      "description": "Il re degli Unni ha appena scoccato la freccia, e Orsola guarda il sangue che le esce dal petto con stupore quieto. Dietro di lei, un uomo con la bocca aperta: è l'ultimo autoritratto conosciuto del pittore.",
+      "image": "assets/images/roma/artworks/martirio-orsola.jpg",
+      "context": "È l'ultima opera documentata di Caravaggio, consegnata a Napoli nel maggio 1610 per il principe genovese Marcantonio Doria. Pochi mesi dopo il pittore morì a Porto Ercole, mentre tentava di tornare a Roma per ricevere la grazia.",
+      "tags": [
+        "sacro",
+        "martirio",
+        "ritratto",
+        "prestito"
+      ],
+      "alt": "Su fondo buio, Sant'Orsola abbassa lo sguardo sulla freccia che le ha appena trafitto il petto; davanti a lei il re degli Unni con l'arco, dietro alcuni uomini, tra cui un volto che è un autoritratto.",
+      "audio": {
+        "durationSec": 30,
+        "languages": [
+          "it",
+          "en"
+        ]
+      },
+      "onsite": []
+    },
+    {
+      "id": "ecce-homo",
+      "guideNumber": 19,
+      "title": "Ecce Homo",
+      "artistId": "caravaggio",
+      "year": "1605–1609 ca.",
+      "technique": "Olio su tela",
+      "dimensions": "111 × 86 cm",
+      "venueId": "scuderie",
+      "location": "Sala 7 · prestito immaginario · collezione privata (in deposito al Museo del Prado)",
+      "floor": "Secondo piano",
+      "mapX": 0.695,
+      "mapY": 0.425,
+      "qr": "CR-SQ-ECCE-HOM",
+      "highlight": false,
+      "description": "Pilato, in abiti seicenteschi, mostra Cristo coronato di spine alla folla, mentre un soldato gli posa sulle spalle il manto. Il volto del governatore, rivolto a noi, sembra chiederci di giudicare insieme a lui.",
+      "image": "assets/images/roma/artworks/ecce-homo.jpg",
+      "context": "Messo all'asta a Madrid nel 2021 come opera di un seguace, il quadro fu ritirato all'ultimo momento e riconosciuto come autografo dagli studiosi. Dopo il restauro è stato presentato al pubblico al Museo del Prado nel 2024.",
+      "tags": [
+        "sacro",
+        "prestito"
+      ],
+      "alt": "Pilato, in abiti del Seicento, si volta verso di noi con un gesto delle mani; dietro di lui Cristo coronato di spine, a torso nudo, mentre un soldato gli posa un mantello sulle spalle.",
+      "audio": {
+        "durationSec": 30,
+        "languages": [
+          "it",
+          "en"
+        ]
+      },
+      "onsite": []
+    },
+    {
+      "id": "vocazione-matteo",
+      "guideNumber": 26,
+      "title": {
+        "it": "Vocazione di San Matteo",
+        "en": "The Calling of Saint Matthew"
+      },
+      "artistId": "caravaggio",
+      "year": "1599–1600",
+      "technique": "Olio su tela",
+      "dimensions": "322 × 340 cm",
+      "venueId": "san-luigi",
+      "location": "Cappella Contarelli, parete sinistra",
+      "floor": null,
+      "qr": "CR-SL-01",
+      "highlight": true,
+      "description": {
+        "it": "Cristo entra in una stanza spoglia e indica Matteo, seduto al tavolo con i compagni a contare monete. Un fascio di luce taglia la parete in diagonale e segue il gesto della mano: è la luce stessa a raccontare la chiamata. La scena sacra è ambientata in un interno contemporaneo, con abiti del tempo del pittore.",
+        "en": "Christ enters a bare room and points to Matthew, seated counting coins. A shaft of light follows his gesture across the wall: light itself tells the story of the calling."
+      },
+      "image": "assets/images/roma/artworks/vocazione-matteo.jpg",
+      "context": "Nel 1599, grazie al cardinale Francesco Maria del Monte, Caravaggio ottiene la sua prima commissione pubblica: le tele per la cappella del cardinale francese Matthieu Cointrel. Il ciclo di San Matteo lo rende in pochi mesi il pittore più discusso di Roma.",
+      "tags": [
+        "sacro",
+        "in-situ"
+      ],
+      "alt": "In una stanza buia, uomini in abiti del Seicento contano monete attorno a un tavolo. Da destra entra Cristo e indica con la mano. Un raggio di luce taglia la parete e illumina i volti.",
+      "easyRead": "Questo quadro racconta una chiamata.\nMatteo lavora: conta i soldi delle tasse.\nGesù entra nella stanza e lo indica con la mano.\nUna luce forte entra dalla finestra.\nLa luce illumina i volti degli uomini.\nMatteo si chiede: chiama proprio me?\nDopo questo momento Matteo seguirà Gesù.",
+      "audioDescription": {
+        "durationSec": 85,
+        "languages": [
+          "it"
+        ],
+        "transcript": "Il quadro è largo più di tre metri. Immagina una stanza buia, quasi una taverna. A sinistra, attorno a un tavolo, cinque uomini vestiti alla moda del Seicento, con cappelli piumati e maniche a sbuffo, contano monete: sono esattori delle tasse. Da destra, quasi nascosto, entra Cristo con San Pietro davanti a sé. Il suo braccio teso, con la mano aperta e il dito puntato, ricorda la mano di Adamo dipinta da Michelangelo. Un fascio di luce entra dall'alto a destra, parallelo al braccio di Cristo, e colpisce i volti degli uomini seduti. Uno di loro, con la barba, porta la mano al petto come a dire: proprio io? Il più giovane, a capo chino, continua a contare il denaro."
+      },
+      "lis": {
+        "durationSec": 75,
+        "languages": [
+          "it"
+        ],
+        "transcript": "Cristo entra in una stanza spoglia e indica Matteo, seduto al tavolo con i compagni a contare monete. Un fascio di luce taglia la parete in diagonale e segue il gesto della mano: è la luce stessa a raccontare la chiamata. La scena sacra è ambientata in un interno contemporaneo, con abiti del tempo del pittore.\n\nNel 1599, grazie al cardinale Francesco Maria del Monte, Caravaggio ottiene la sua prima commissione pubblica: le tele per la cappella del cardinale francese Matthieu Cointrel. Il ciclo di San Matteo lo rende in pochi mesi il pittore più discusso di Roma."
+      },
+      "audio": {
+        "durationSec": 30,
+        "languages": [
+          "it",
+          "en"
+        ]
+      },
+      "onsite": [
+        {
+          "type": "video",
+          "title": {
+            "it": "Il restauro della cappella",
+            "en": "Restoring the chapel"
+          },
+          "description": {
+            "it": "Approfondimento video di 4 minuti.",
+            "en": "4-minute video."
+          }
+        },
+        {
+          "type": "ar",
+          "title": {
+            "it": "Segui la luce",
+            "en": "Follow the light"
+          },
+          "description": {
+            "it": "Inquadra il dipinto e scopri la direzione della luce.",
+            "en": "Frame the painting to reveal the light's path."
+          },
+          "alternative": {
+            "it": "L'esperienza segue il fascio di luce del dipinto: entra dall'alto a destra, sopra la figura di Cristo, e attraversa la stanza in diagonale fino al gruppo seduto al tavolo, dove illumina i volti e Matteo. La finestra in alto non è la fonte: la luce arriva da fuori del quadro, dalla stessa parte da cui entra Cristo.",
+            "en": "The experience follows the beam of light in the painting: it enters from the upper right, above Christ, and crosses the room diagonally to the group at the table, lighting up the faces and Matthew. The window at the top is not the source: the light comes from outside the picture, from the same side as Christ."
+          }
+        }
+      ]
+    },
+    {
+      "id": "martirio-matteo",
+      "guideNumber": 27,
+      "title": {
+        "it": "Martirio di San Matteo",
+        "en": "The Martyrdom of Saint Matthew"
+      },
+      "artistId": "caravaggio",
+      "year": "1599–1600",
+      "technique": "Olio su tela",
+      "dimensions": "323 × 343 cm",
+      "venueId": "san-luigi",
+      "location": "Cappella Contarelli, parete destra",
+      "floor": null,
+      "qr": "CR-SL-02",
+      "highlight": false,
+      "description": {
+        "it": "Il carnefice al centro, illuminato, domina una scena di fuga e sgomento. Sullo sfondo, a sinistra, il pittore inserisce il proprio autoritratto, testimone della violenza.",
+        "en": "The lit executioner dominates a scene of panic. In the background Caravaggio includes his own self-portrait as a witness."
+      },
+      "image": "assets/images/roma/artworks/martirio-matteo.jpg",
+      "context": "Le radiografie hanno mostrato che il pittore ricominciò la composizione più volte, passando da un'impostazione affollata e lontana a questa scena concentrata. È il primo grande quadro d'azione di Caravaggio e il suo banco di prova come autore di storie.",
+      "tags": [
+        "sacro",
+        "martirio",
+        "in-situ",
+        "ritratto"
+      ],
+      "alt": "In una chiesa buia un giovane carnefice seminudo, al centro, afferra il braccio di Matteo caduto a terra; attorno figure fuggono spaventate, dall'alto un angelo porge la palma del martirio.",
+      "audio": {
+        "durationSec": 30,
+        "languages": [
+          "it",
+          "en"
+        ]
+      },
+      "onsite": [
+        {
+          "type": "images",
+          "title": {
+            "it": "Le radiografie",
+            "en": "X-ray images"
+          },
+          "description": {
+            "it": "Le prime idee nascoste sotto la pittura.",
+            "en": "First ideas hidden beneath the paint."
+          }
+        }
+      ]
+    },
+    {
+      "id": "matteo-angelo",
+      "guideNumber": 28,
+      "title": {
+        "it": "San Matteo e l'angelo",
+        "en": "Saint Matthew and the Angel"
+      },
+      "artistId": "caravaggio",
+      "year": "1602",
+      "technique": "Olio su tela",
+      "dimensions": "296,5 × 189 cm",
+      "venueId": "san-luigi",
+      "location": "Cappella Contarelli, altare",
+      "floor": null,
+      "qr": "CR-SL-03",
+      "highlight": false,
+      "description": {
+        "it": "Pala d'altare della cappella. È la seconda versione: la prima, rifiutata perché il santo appariva troppo rozzo, fu distrutta a Berlino nel 1945.",
+        "en": "The chapel's altarpiece, a second version: the first, rejected, was destroyed in Berlin in 1945."
+      },
+      "image": "assets/images/roma/artworks/matteo-angelo.jpg",
+      "context": "La prima versione, con un santo dall'aria contadina e le gambe incrociate, fu rifiutata dal clero di San Luigi e acquistata dal marchese Vincenzo Giustiniani. Finita a Berlino, andò distrutta nel 1945: oggi la conosciamo solo da fotografie in bianco e nero.",
+      "tags": [
+        "sacro",
+        "in-situ"
+      ],
+      "alt": "San Matteo, con un ginocchio appoggiato a uno sgabello in bilico, si volta verso un angelo che, sospeso in aria in alto, conta sulle dita gli argomenti da scrivere.",
+      "audio": {
+        "durationSec": 30,
+        "languages": [
+          "it"
+        ]
+      },
+      "onsite": []
+    },
+    {
+      "id": "conversione-paolo",
+      "guideNumber": 29,
+      "title": {
+        "it": "Conversione di San Paolo",
+        "en": "The Conversion of Saint Paul"
+      },
+      "artistId": "caravaggio",
+      "year": "1601",
+      "technique": "Olio su tela",
+      "dimensions": "230 × 175 cm",
+      "venueId": "santa-maria-popolo",
+      "location": "Cappella Cerasi, parete destra",
+      "floor": null,
+      "qr": "CR-MP-01",
+      "highlight": true,
+      "description": {
+        "it": "Saulo è a terra, a braccia aperte, accecato dalla luce. Il cavallo occupa quasi tutta la scena: l'evento miracoloso avviene in silenzio, senza apparizioni celesti.",
+        "en": "Saul lies on the ground, arms open, blinded by light. The horse fills the scene: the miracle happens in silence."
+      },
+      "image": "assets/images/roma/artworks/conversione-paolo.jpg",
+      "context": "La cappella fu commissionata nel 1600 da Tiberio Cerasi, tesoriere generale di papa Clemente VIII, che morì l'anno seguente. Della Conversione esiste una prima versione su tavola, molto più movimentata, oggi in collezione privata: questa seconda tela è più silenziosa e radicale.",
+      "tags": [
+        "sacro",
+        "in-situ"
+      ],
+      "alt": "Saulo giace a terra a braccia aperte, accecato dalla luce. Un grande cavallo pezzato occupa quasi tutta la scena; un vecchio palafreniere lo tiene per le briglie.",
+      "easyRead": "Saulo è un soldato.\nÈ caduto da cavallo.\nUna luce forte lo ha accecato.\nSaulo ha capito che deve cambiare vita.\nDopo si chiamerà Paolo.\nNel quadro c'è un grande cavallo.\nNon ci sono angeli: c'è solo la luce.",
+      "audioDescription": {
+        "durationSec": 80,
+        "languages": [
+          "it"
+        ],
+        "transcript": "La tela è alta più di due metri. In basso, sdraiato sulla schiena e in scorcio, con i piedi verso di noi, c'è Saulo, un soldato romano in armatura e mantello rosso. Ha gli occhi chiusi e le braccia aperte verso l'alto, come per accogliere la luce che lo ha accecato. Sopra di lui, a occupare quasi tutto il quadro, c'è un grande cavallo da tiro pezzato, bianco e marrone, che alza con cautela una zampa per non calpestarlo. Dietro il cavallo, un vecchio palafreniere con la fronte rugosa lo tiene per le briglie. Non ci sono angeli né cielo aperto: solo la luce, che arriva dall'alto e illumina il ventre dell'animale e il corpo di Saulo."
+      },
+      "audio": {
+        "durationSec": 30,
+        "languages": [
+          "it",
+          "en"
+        ]
+      },
+      "onsite": [
+        {
+          "type": "video",
+          "title": {
+            "it": "Due versioni a confronto",
+            "en": "Two versions compared"
+          },
+          "description": {
+            "it": "La prima versione su tavola, oggi in collezione privata.",
+            "en": "The first panel version, now privately owned."
+          }
+        }
+      ]
+    },
+    {
+      "id": "crocifissione-pietro",
+      "guideNumber": 30,
+      "title": {
+        "it": "Crocifissione di San Pietro",
+        "en": "The Crucifixion of Saint Peter"
+      },
+      "artistId": "caravaggio",
+      "year": "1601",
+      "technique": "Olio su tela",
+      "dimensions": "230 × 175 cm",
+      "venueId": "santa-maria-popolo",
+      "location": "Cappella Cerasi, parete sinistra",
+      "floor": null,
+      "qr": "CR-MP-02",
+      "highlight": false,
+      "description": {
+        "it": "Tre uomini faticano per sollevare la croce capovolta. I volti degli aguzzini sono nascosti: al centro resta lo sforzo fisico e lo sguardo lucido dell'anziano apostolo.",
+        "en": "Three men struggle to raise the inverted cross; the executioners' faces are hidden, leaving the old apostle's clear gaze at the centre."
+      },
+      "image": "assets/images/roma/artworks/crocifissione-pietro.jpg",
+      "context": "Nella stessa cappella Caravaggio lavora accanto alla pala dell'Assunta di Annibale Carracci, l'altro grande protagonista della pittura romana del tempo. Il confronto diretto tra i due linguaggi, classico e naturalista, è ancora oggi visibile a pochi metri di distanza.",
+      "tags": [
+        "sacro",
+        "martirio",
+        "in-situ"
+      ],
+      "alt": "Tre uomini faticano a sollevare la croce su cui è inchiodato Pietro, anziano e a testa in giù: uno tira una fune, uno spinge con la schiena, uno solleva con le braccia.",
+      "audio": {
+        "durationSec": 30,
+        "languages": [
+          "it",
+          "en"
+        ]
+      },
+      "onsite": []
+    },
+    {
+      "id": "madonna-pellegrini",
+      "guideNumber": 31,
+      "title": {
+        "it": "Madonna dei Pellegrini",
+        "en": "Madonna of Loreto"
+      },
+      "artistId": "caravaggio",
+      "year": "1604–1606",
+      "technique": "Olio su tela",
+      "dimensions": "260 × 150 cm",
+      "venueId": "sant-agostino",
+      "location": "Cappella Cavalletti",
+      "floor": null,
+      "qr": "CR-SA-01",
+      "highlight": true,
+      "description": {
+        "it": "La Vergine appare sulla soglia di una casa a due pellegrini poveri. I piedi sporchi in primo piano scandalizzarono i contemporanei e resero l'opera popolarissima.",
+        "en": "The Virgin appears on a doorstep to two poor pilgrims. Their dirty feet scandalised contemporaries and made the work hugely popular."
+      },
+      "image": "assets/images/roma/artworks/madonna-pellegrini.jpg",
+      "context": "La pala fu voluta dagli eredi di Ermete Cavalletti, che nel testamento aveva chiesto una cappella dedicata alla Madonna di Loreto. Il biografo Giovanni Baglione racconta lo scandalo suscitato dai piedi sporchi e dalla cuffia lacera della pellegrina.",
+      "tags": [
+        "sacro",
+        "in-situ"
+      ],
+      "alt": "Sulla soglia di una casa, la Madonna con il Bambino in braccio si affaccia verso due pellegrini poveri inginocchiati, visti di spalle: si vedono le piante dei piedi sporche dell'uomo.",
+      "easyRead": "Due pellegrini poveri sono in viaggio.\nArrivano davanti a una casa.\nSulla porta c'è la Madonna con il Bambino.\nI pellegrini si inginocchiano.\nHanno i piedi sporchi per il lungo cammino.\nIl pittore mostra persone semplici, come noi.",
+      "audioDescription": {
+        "durationSec": 75,
+        "languages": [
+          "it"
+        ],
+        "transcript": "La pala è alta più di due metri e mezzo. A sinistra si vede la soglia di una casa: un muro di intonaco scrostato e lo stipite di una porta. Sulla soglia, in piedi e appoggiata con un fianco alla porta, c'è la Madonna, giovane e scalza, con in braccio un Bambino grande e nudo. Davanti a lei, in basso a destra, sono inginocchiati due pellegrini poveri, un uomo e una donna anziani, visti di spalle, con le mani giunte. L'uomo ha il bastone appoggiato alla spalla e i piedi nudi e sporchi rivolti verso di noi, proprio all'altezza degli occhi di chi entra nella cappella."
+      },
+      "lis": {
+        "durationSec": 75,
+        "languages": [
+          "it"
+        ],
+        "transcript": "La Vergine appare sulla soglia di una casa a due pellegrini poveri. I piedi sporchi in primo piano scandalizzarono i contemporanei e resero l'opera popolarissima.\n\nLa pala fu voluta dagli eredi di Ermete Cavalletti, che nel testamento aveva chiesto una cappella dedicata alla Madonna di Loreto. Il biografo Giovanni Baglione racconta lo scandalo suscitato dai piedi sporchi e dalla cuffia lacera della pellegrina."
+      },
+      "audio": {
+        "durationSec": 30,
+        "languages": [
+          "it",
+          "en"
+        ]
+      },
+      "onsite": [
+        {
+          "type": "images",
+          "title": {
+            "it": "La modella",
+            "en": "The model"
+          },
+          "description": {
+            "it": "Lo stesso volto in altre opere del pittore.",
+            "en": "The same face in other works."
+          }
+        }
+      ]
+    },
+    {
+      "id": "giuditta-oloferne",
+      "guideNumber": 32,
+      "title": {
+        "it": "Giuditta e Oloferne",
+        "en": "Judith Beheading Holofernes"
+      },
+      "artistId": "caravaggio",
+      "year": "1599 ca.",
+      "technique": "Olio su tela",
+      "dimensions": "145 × 195 cm",
+      "venueId": "barberini",
+      "location": "Piano nobile",
+      "floor": null,
+      "qr": "CR-BA-01",
+      "highlight": true,
+      "description": {
+        "it": "Giuditta compie il gesto con un misto di determinazione e ripugnanza, mentre l'anziana serva attende con il sacco. Il drappo rosso incornicia l'azione come un sipario.",
+        "en": "Judith acts with both resolve and revulsion while the old servant waits. The red drape frames the action like a curtain."
+      },
+      "image": "assets/images/roma/artworks/giuditta-oloferne.jpg",
+      "context": "Il quadro appartenne probabilmente al banchiere genovese Ottavio Costa, tra i più fedeli collezionisti del pittore. Rimasto a lungo sconosciuto, è riemerso solo nel Novecento ed è entrato nelle collezioni dello Stato, diventando una delle immagini più celebri di Palazzo Barberini.",
+      "tags": [
+        "sacro",
+        "martirio"
+      ],
+      "alt": "Giuditta, giovane, con la fronte aggrottata, taglia con la spada la gola di Oloferne disteso sul letto, che urla; accanto a lei un'anziana serva regge un sacco. In alto un drappo rosso.",
+      "audio": {
+        "durationSec": 30,
+        "languages": [
+          "it",
+          "en"
+        ]
+      },
+      "onsite": [
+        {
+          "type": "ar",
+          "title": {
+            "it": "Il teatro della luce",
+            "en": "Theatre of light"
+          },
+          "description": {
+            "it": "Ricostruzione 3D dell'illuminazione in studio.",
+            "en": "3D reconstruction of the studio lighting."
+          },
+          "alternative": {
+            "it": "La ricostruzione mostra come poteva essere illuminato lo studio: una sola luce alta da sinistra, su figure in posa davanti a un fondo scuro. Così i corpi emergono dal buio e le ombre sono nette, come su un palcoscenico.",
+            "en": "The reconstruction shows how the studio may have been lit: a single high light from the left, on posed figures in front of a dark background. The bodies emerge from the dark with sharp shadows, as on a stage."
+          }
+        }
+      ]
+    },
+    {
+      "id": "narciso",
+      "guideNumber": 33,
+      "title": {
+        "it": "Narciso",
+        "en": "Narcissus"
+      },
+      "artistId": "caravaggio",
+      "year": "1597–1599",
+      "technique": "Olio su tela (attribuito)",
+      "dimensions": "113 × 95 cm",
+      "venueId": "barberini",
+      "location": "Piano nobile",
+      "floor": null,
+      "qr": "CR-BA-02",
+      "highlight": false,
+      "description": {
+        "it": "Il giovane si specchia nell'acqua formando con il proprio riflesso un cerchio chiuso. L'attribuzione è discussa, ma l'opera resta tra le più amate del museo.",
+        "en": "The youth and his reflection form a closed circle. The attribution is debated, but it remains a museum favourite."
+      },
+      "image": "assets/images/roma/artworks/narciso.jpg",
+      "context": "Il soggetto viene dalle Metamorfosi di Ovidio, molto lette nella Roma di fine Cinquecento. L'attribuzione a Caravaggio è stata proposta nel Novecento e resta dibattuta: alcuni studiosi pensano a un seguace come Giovanni Antonio Galli, detto lo Spadarino.",
+      "tags": [
+        "mito",
+        "profano"
+      ],
+      "alt": "Un giovane in farsetto broccato si china in ginocchio sul bordo dell'acqua e guarda il proprio riflesso; le braccia e il riflesso formano un cerchio. Fondo completamente scuro.",
+      "audio": {
+        "durationSec": 30,
+        "languages": [
+          "it"
+        ]
+      },
+      "onsite": []
+    },
+    {
+      "id": "bacchino-malato",
+      "guideNumber": 21,
+      "title": {
+        "it": "Bacchino malato",
+        "en": "Young Sick Bacchus"
+      },
+      "artistId": "caravaggio",
+      "year": "1593 ca.",
+      "technique": "Olio su tela",
+      "dimensions": "67 × 53 cm",
+      "venueId": "borghese",
+      "location": "Sala del Sileno",
+      "floor": null,
+      "qr": "CR-BO-01",
+      "highlight": false,
+      "description": {
+        "it": "Probabile autoritratto giovanile allo specchio, forse dipinto durante una convalescenza. Il colorito livido ha dato il nome all'opera.",
+        "en": "Probably an early mirror self-portrait, perhaps painted while convalescing."
+      },
+      "image": "assets/images/roma/artworks/bacchino-malato.jpg",
+      "context": "Appena arrivato a Roma, Caravaggio lavora nella bottega del Cavalier d'Arpino dipingendo fiori e frutta. Nel 1607 i quadri lasciati in quella bottega furono sequestrati e finirono nelle mani di Scipione Borghese: così il Bacchino è arrivato fino alla Galleria.",
+      "tags": [
+        "ritratto",
+        "mito",
+        "profano"
+      ],
+      "alt": "Un giovane dalla pelle pallida e le labbra livide, coronato d'edera, tiene un grappolo d'uva bianca e si volta verso di noi; sul tavolo di pietra due pesche e un grappolo nero.",
+      "audio": {
+        "durationSec": 30,
+        "languages": [
+          "it",
+          "en"
+        ]
+      },
+      "onsite": []
+    },
+    {
+      "id": "ragazzo-canestra",
+      "guideNumber": 22,
+      "title": {
+        "it": "Ragazzo con canestra di frutta",
+        "en": "Boy with a Basket of Fruit"
+      },
+      "artistId": "caravaggio",
+      "year": "1593 ca.",
+      "technique": "Olio su tela",
+      "dimensions": "70 × 67 cm",
+      "venueId": "borghese",
+      "location": "Sala del Sileno",
+      "floor": null,
+      "qr": "CR-BO-02",
+      "highlight": true,
+      "description": {
+        "it": "La cesta di frutta, dipinta con precisione quasi botanica, compete per attenzione con il volto del ragazzo: un manifesto della pittura dal naturale.",
+        "en": "The almost botanically precise fruit basket competes with the boy's face: a manifesto of painting from life."
+      },
+      "image": "assets/images/roma/artworks/ragazzo-canestra.jpg",
+      "context": "Nei primi anni romani il giovane pittore, senza committenti, dipinge mezze figure da vendere sul mercato. Anche questa tela proviene dal sequestro della bottega del Cavalier d'Arpino del 1607, voluto dal cardinale Scipione Borghese.",
+      "tags": [
+        "genere",
+        "natura-morta",
+        "profano"
+      ],
+      "alt": "Un ragazzo dalla camicia bianca scivolata sulla spalla regge una grande cesta di frutta: uva, mele, pesche, melagrane. Il volto è leggermente reclinato, la bocca socchiusa.",
+      "audio": {
+        "durationSec": 30,
+        "languages": [
+          "it",
+          "en"
+        ]
+      },
+      "onsite": []
+    },
+    {
+      "id": "madonna-palafrenieri",
+      "guideNumber": 23,
+      "title": "Madonna dei Palafrenieri",
+      "artistId": "caravaggio",
+      "year": "1605–1606",
+      "technique": "Olio su tela",
+      "dimensions": "292 × 211 cm",
+      "venueId": "borghese",
+      "location": "Sala del Sileno",
+      "floor": null,
+      "qr": "CR-BO-03",
+      "highlight": false,
+      "description": {
+        "it": "Destinata a San Pietro, fu rimossa dopo pochi giorni e acquistata da Scipione Borghese. Maria e il Bambino schiacciano insieme il serpente sotto lo sguardo di Sant'Anna.",
+        "en": "Intended for Saint Peter's, it was removed within days and bought by Scipione Borghese."
+      },
+      "image": "assets/images/roma/artworks/madonna-palafrenieri.jpg",
+      "context": "La Confraternita dei Palafrenieri, gli addetti alle scuderie papali, commissionò la pala per il proprio altare nella nuova basilica di San Pietro. Esposta per pochissimo tempo nel 1606, fu rimossa e venduta al cardinale Scipione Borghese.",
+      "tags": [
+        "sacro"
+      ],
+      "alt": "La Madonna, chinata, aiuta il Bambino nudo a schiacciare con il piede la testa di un serpente; accanto, Sant'Anna anziana osserva in piedi con le mani giunte.",
+      "audio": {
+        "durationSec": 30,
+        "languages": [
+          "it"
+        ]
+      },
+      "onsite": []
+    },
+    {
+      "id": "san-girolamo",
+      "guideNumber": 24,
+      "title": {
+        "it": "San Girolamo scrivente",
+        "en": "Saint Jerome Writing"
+      },
+      "artistId": "caravaggio",
+      "year": "1605–1606",
+      "technique": "Olio su tela",
+      "dimensions": "112 × 157 cm",
+      "venueId": "borghese",
+      "location": "Sala del Sileno",
+      "floor": null,
+      "qr": "CR-BO-04",
+      "highlight": false,
+      "description": {
+        "it": "Il braccio teso del santo collega la testa calva al teschio sul tavolo: studio e meditazione sulla morte in una composizione orizzontale essenziale.",
+        "en": "The saint's outstretched arm links his bald head to the skull: study and meditation on death."
+      },
+      "image": "assets/images/roma/artworks/san-girolamo.jpg",
+      "context": "Girolamo è il dotto che tradusse la Bibbia in latino, la Vulgata, patrono degli studiosi. Il tema del teschio accanto ai libri richiama la vanitas, la riflessione sulla brevità della vita, molto amata nella Roma della Controriforma.",
+      "tags": [
+        "sacro"
+      ],
+      "alt": "Il santo anziano e calvo, avvolto in un mantello rosso, legge e scrive chino su un tavolo pieno di libri; il braccio teso arriva fino a un teschio appoggiato all'altro capo.",
+      "audio": {
+        "durationSec": 30,
+        "languages": [
+          "it"
+        ]
+      },
+      "onsite": []
+    },
+    {
+      "id": "davide-golia",
+      "guideNumber": 25,
+      "title": {
+        "it": "Davide con la testa di Golia",
+        "en": "David with the Head of Goliath"
+      },
+      "artistId": "caravaggio",
+      "year": "1609–1610",
+      "technique": "Olio su tela",
+      "dimensions": "125 × 101 cm",
+      "venueId": "borghese",
+      "location": "Sala del Sileno",
+      "floor": null,
+      "qr": "CR-BO-05",
+      "highlight": true,
+      "description": {
+        "it": "Nella testa mozzata di Golia il pittore ritrae se stesso. L'opera, inviata a Roma negli ultimi anni, è letta come una richiesta di perdono.",
+        "en": "Caravaggio painted his own face as Goliath's severed head, often read as a plea for pardon."
+      },
+      "image": "assets/images/roma/artworks/davide-golia.jpg",
+      "context": "Dopo l'omicidio di Ranuccio Tomassoni, nel 1606, Caravaggio è condannato alla pena capitale e fugge da Roma. Molti studiosi pensano che questo quadro fosse destinato proprio a Scipione Borghese, nipote del papa, per ottenere la grazia che arrivò troppo tardi.",
+      "tags": [
+        "sacro",
+        "ritratto"
+      ],
+      "alt": "Davide, un giovane dal torso nudo, tiene sollevata per i capelli la testa mozzata di Golia, il cui volto è un autoritratto del pittore; il ragazzo la guarda con un'espressione pensosa.",
+      "easyRead": "Davide è un ragazzo.\nHa vinto contro un gigante, Golia.\nNel quadro tiene in mano la testa del gigante.\nDavide non è felice: è triste.\nIl volto di Golia è il volto del pittore.\nIl pittore si sentiva colpevole e chiedeva perdono.",
+      "audioDescription": {
+        "durationSec": 75,
+        "languages": [
+          "it"
+        ],
+        "transcript": "La tela è alta circa un metro e venticinque. Da un fondo completamente nero emerge, a sinistra, un ragazzo con il torso nudo e una camicia bianca abbassata in vita. Con il braccio sinistro teso in avanti tiene per i capelli una grande testa mozzata, che sporge verso di noi. È la testa del gigante Golia: ha gli occhi semiaperti, la bocca socchiusa e il sangue che cola dal collo. Quel volto è un autoritratto del pittore negli ultimi anni di vita. Nella mano destra Davide stringe la spada, abbassata. Il ragazzo non esulta: guarda la testa con un'espressione triste, quasi di pietà."
+      },
+      "audio": {
+        "durationSec": 30,
+        "languages": [
+          "it",
+          "en"
+        ]
+      },
+      "onsite": [
+        {
+          "type": "video",
+          "title": {
+            "it": "Intervista al curatore",
+            "en": "Curator interview"
+          },
+          "description": {
+            "it": "Il significato dell'autoritratto.",
+            "en": "On the meaning of the self-portrait."
+          }
+        }
+      ]
+    },
+    {
+      "id": "buona-ventura",
+      "guideNumber": 34,
+      "title": {
+        "it": "Buona ventura",
+        "en": "The Fortune Teller"
+      },
+      "artistId": "caravaggio",
+      "year": "1595 ca.",
+      "technique": "Olio su tela",
+      "dimensions": "115 × 150 cm",
+      "venueId": "capitolini",
+      "location": "Pinacoteca, Sala di Santa Petronilla",
+      "floor": null,
+      "qr": "CR-CA-01",
+      "highlight": false,
+      "description": {
+        "it": "Una zingara legge la mano a un giovane ingenuo e intanto gli sfila l'anello. Scena di genere che ebbe enorme fortuna e molti imitatori.",
+        "en": "A gypsy reads a naive youth's palm while slipping off his ring."
+      },
+      "image": "assets/images/roma/artworks/buona-ventura.jpg",
+      "context": "Il tema della zingara che legge la mano era popolare nel teatro e nelle stampe del tempo. Caravaggio ne dipinse due versioni: questa è giunta ai Capitolini con la collezione Pio acquistata da papa Benedetto XIV; l'altra è oggi al Louvre.",
+      "tags": [
+        "genere",
+        "profano"
+      ],
+      "alt": "Una giovane zingara con un turbante bianco legge la mano a un ragazzo elegante con il cappello piumato e la spada, e intanto gli sfila un anello dal dito. Fondo chiaro e spoglio.",
+      "audio": {
+        "durationSec": 30,
+        "languages": [
+          "it",
+          "en"
+        ]
+      },
+      "onsite": []
+    },
+    {
+      "id": "battista-capitolini",
+      "guideNumber": 35,
+      "title": {
+        "it": "San Giovanni Battista",
+        "en": "Saint John the Baptist"
+      },
+      "artistId": "caravaggio",
+      "year": "1602",
+      "technique": "Olio su tela",
+      "dimensions": "129 × 94 cm",
+      "venueId": "capitolini",
+      "location": "Pinacoteca, Sala di Santa Petronilla",
+      "floor": null,
+      "qr": "CR-CA-02",
+      "highlight": false,
+      "description": {
+        "it": "Il giovane santo abbraccia un montone con un sorriso complice: una citazione degli ignudi di Michelangelo trasformata in immagine viva e sensuale.",
+        "en": "The young saint embraces a ram, a lively take on Michelangelo's nudes."
+      },
+      "image": "assets/images/roma/artworks/battista-capitolini.jpg",
+      "context": "Il quadro fu dipinto per Ciriaco Mattei, fratello del cardinale Girolamo, nella cui casa Caravaggio visse per un periodo. Della tela esiste una replica antica alla Galleria Doria Pamphilj, segno del successo immediato dell'invenzione.",
+      "tags": [
+        "sacro",
+        "mito"
+      ],
+      "alt": "Un ragazzo nudo e sorridente, seduto su un drappo rosso e una pelle, abbraccia un montone con la testa accostata alla sua; si volta verso di noi.",
+      "audio": {
+        "durationSec": 30,
+        "languages": [
+          "it"
+        ]
+      },
+      "onsite": []
+    },
+    {
+      "id": "riposo-fuga",
+      "guideNumber": 36,
+      "title": {
+        "it": "Riposo durante la fuga in Egitto",
+        "en": "Rest on the Flight into Egypt"
+      },
+      "artistId": "caravaggio",
+      "year": "1597 ca.",
+      "technique": "Olio su tela",
+      "dimensions": "135,5 × 166,5 cm",
+      "venueId": "doria-pamphilj",
+      "location": "Sala Aldobrandini",
+      "floor": null,
+      "qr": "CR-DP-01",
+      "highlight": true,
+      "description": {
+        "it": "Un angelo suona il violino per la Sacra Famiglia mentre Giuseppe regge lo spartito. Uno dei rari paesaggi del pittore, pieno di luce e di quiete.",
+        "en": "An angel plays the violin while Joseph holds the score. One of the painter's rare landscapes."
+      },
+      "image": "assets/images/roma/artworks/riposo-fuga.jpg",
+      "context": "È una delle opere giovanili realizzate quando il pittore viveva nel palazzo del cardinale Del Monte, appassionato di musica. Lo spartito che Giuseppe tiene aperto riporta un mottetto del compositore fiammingo Noël Bauldeweyn su versi del Cantico dei Cantici.",
+      "tags": [
+        "sacro",
+        "musica"
+      ],
+      "alt": "In un paesaggio d'autunno, un angelo visto di spalle suona il violino; Giuseppe, anziano, regge lo spartito. A destra la Madonna dorme con il Bambino in braccio, accanto un asino.",
+      "audio": {
+        "durationSec": 30,
+        "languages": [
+          "it",
+          "en"
+        ]
+      },
+      "onsite": [
+        {
+          "type": "images",
+          "title": {
+            "it": "La musica nel quadro",
+            "en": "The music in the painting"
+          },
+          "description": {
+            "it": "Lo spartito è un mottetto reale: ascoltalo in sala.",
+            "en": "The score is a real motet: listen on site."
+          }
+        }
+      ]
+    },
+    {
+      "id": "maddalena-penitente",
+      "guideNumber": 37,
+      "title": {
+        "it": "Maddalena penitente",
+        "en": "Penitent Magdalene"
+      },
+      "artistId": "caravaggio",
+      "year": "1597 ca.",
+      "technique": "Olio su tela",
+      "dimensions": "122,5 × 98,5 cm",
+      "venueId": "doria-pamphilj",
+      "location": "Sala Aldobrandini",
+      "floor": null,
+      "qr": "CR-DP-02",
+      "highlight": false,
+      "description": {
+        "it": "Una ragazza seduta su una seggiola bassa, i gioielli abbandonati a terra: il pentimento raccontato con un'immagine quotidiana e silenziosa.",
+        "en": "A girl on a low chair, jewels discarded on the floor: repentance as a quiet everyday scene."
+      },
+      "image": "assets/images/roma/artworks/maddalena-penitente.jpg",
+      "context": "Il biografo Giovan Pietro Bellori racconta che il pittore ritrasse una ragazza che si asciugava i capelli e la trasformò in Maddalena aggiungendo pochi oggetti. Il volto torna nel Riposo durante la fuga, appeso nella stessa sala.",
+      "tags": [
+        "sacro"
+      ],
+      "alt": "Una ragazza con i capelli ramati, a capo chino, siede su una seggiola bassa in una stanza vuota; a terra accanto a lei collane di perle, gioielli e un vasetto d'unguento.",
+      "audio": {
+        "durationSec": 30,
+        "languages": [
+          "it"
+        ]
+      },
+      "onsite": []
+    },
+    {
+      "id": "battista-corsini",
+      "guideNumber": 38,
+      "title": {
+        "it": "San Giovanni Battista",
+        "en": "Saint John the Baptist"
+      },
+      "artistId": "caravaggio",
+      "year": "1604–1606",
+      "technique": "Olio su tela",
+      "dimensions": "94 × 131 cm",
+      "venueId": "corsini",
+      "location": "Sala del Caravaggio",
+      "floor": null,
+      "qr": "CR-CO-01",
+      "highlight": false,
+      "description": {
+        "it": "Un Battista adolescente e malinconico emerge dal buio, avvolto in un mantello rosso. Lontano dalla grazia del modello capitolino, è un'immagine di solitudine.",
+        "en": "A melancholic adolescent Baptist emerges from the dark in a red cloak, an image of solitude."
+      },
+      "image": "assets/images/roma/artworks/battista-corsini.jpg",
+      "context": "Negli ultimi anni romani Caravaggio torna più volte sul giovane Battista nel deserto, trasformando il soggetto in un'immagine di solitudine. La tela entrò nella quadreria dei Corsini, la famiglia di papa Clemente XII, nel Settecento.",
+      "tags": [
+        "sacro"
+      ],
+      "alt": "Un giovane Battista malinconico, seduto, emerge dal buio avvolto in un mantello rosso; tiene una canna sottile e guarda in basso, pensieroso.",
+      "audio": {
+        "durationSec": 30,
+        "languages": [
+          "it"
+        ]
+      },
+      "onsite": []
+    }
+  ],
+  "itineraries": [
+    {
+      "id": "capolavori",
+      "exhibitionId": "caravaggio-roma",
+      "title": {
+        "it": "Capolavori da non perdere",
+        "en": "Unmissable masterpieces"
+      },
+      "description": {
+        "it": "Le opere più celebri in mezza giornata, da Piazza del Popolo a Villa Borghese passando per il centro.",
+        "en": "The most famous works in half a day."
+      },
+      "duration": "5 h",
+      "distance": "5,1 km",
+      "level": {
+        "it": "Per tutti",
+        "en": "For everyone"
+      },
+      "mode": "walking",
+      "stops": [
+        {
+          "venueId": "scuderie",
+          "artworkIds": [
+            "medusa",
+            "cena-emmaus"
+          ]
+        },
+        {
+          "venueId": "santa-maria-popolo",
+          "artworkIds": [
+            "conversione-paolo",
+            "crocifissione-pietro"
+          ]
+        },
+        {
+          "venueId": "san-luigi",
+          "artworkIds": [
+            "vocazione-matteo"
+          ]
+        },
+        {
+          "venueId": "sant-agostino",
+          "artworkIds": [
+            "madonna-pellegrini"
+          ]
+        },
+        {
+          "venueId": "borghese",
+          "artworkIds": [
+            "ragazzo-canestra",
+            "davide-golia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "campo-marzio",
+      "exhibitionId": "caravaggio-roma",
+      "title": {
+        "it": "Le chiese di Campo Marzio",
+        "en": "Churches of Campo Marzio"
+      },
+      "description": {
+        "it": "Una passeggiata breve tra le chiese dove il pittore lavorava e viveva, a pochi passi da Piazza Navona.",
+        "en": "A short walk through the churches near Piazza Navona where the painter lived and worked."
+      },
+      "duration": "1 h 30",
+      "distance": "1,3 km",
+      "level": {
+        "it": "Approfondimento",
+        "en": "In depth"
+      },
+      "mode": "walking",
+      "stops": [
+        {
+          "venueId": "sant-agostino",
+          "artworkIds": [
+            "madonna-pellegrini"
+          ]
+        },
+        {
+          "venueId": "san-luigi",
+          "artworkIds": [
+            "vocazione-matteo",
+            "martirio-matteo",
+            "matteo-angelo"
+          ]
+        },
+        {
+          "venueId": "doria-pamphilj",
+          "artworkIds": [
+            "riposo-fuga",
+            "maddalena-penitente"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "famiglie",
+      "exhibitionId": "caravaggio-roma",
+      "title": {
+        "it": "Percorso per famiglie",
+        "en": "Family route"
+      },
+      "description": {
+        "it": "Frutta, musica e indovini: le opere più narrative, con domande e giochi di osservazione per i più piccoli.",
+        "en": "Fruit, music and fortune tellers: the most story-rich works, with observation games for kids."
+      },
+      "duration": "2 h",
+      "distance": "—",
+      "level": {
+        "it": "Famiglie",
+        "en": "Families"
+      },
+      "mode": "mixed",
+      "stops": [
+        {
+          "venueId": "borghese",
+          "artworkIds": [
+            "ragazzo-canestra",
+            "bacchino-malato"
+          ]
+        },
+        {
+          "venueId": "capitolini",
+          "artworkIds": [
+            "buona-ventura"
+          ]
+        },
+        {
+          "venueId": "doria-pamphilj",
+          "artworkIds": [
+            "riposo-fuga"
+          ]
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "scuderie-giovane",
+      "venueId": "scuderie",
+      "kind": "theme",
+      "title": {
+        "it": "Il giovane Caravaggio: natura, musica e mito",
+        "en": "Young Caravaggio: nature, music and myth"
+      },
+      "description": {
+        "it": "Le opere dei primi anni romani: nature morte, musici, giocatori di carte e figure del mito.",
+        "en": "The works of the early Roman years: still lifes, musicians, card players and figures from myth."
+      },
+      "duration": "47 min",
+      "artworkIds": [
+        "canestra-frutta",
+        "bacco-uffizi",
+        "medusa",
+        "bari",
+        "suonatore-liuto",
+        "ragazzo-ramarro",
+        "amor-vincit"
+      ],
+      "exhibitionId": "caravaggio-roma",
+      "tagId": "genere"
+    },
+    {
+      "id": "scuderie-sacro",
+      "venueId": "scuderie",
+      "kind": "theme",
+      "title": {
+        "it": "Storie sacre",
+        "en": "Sacred stories"
+      },
+      "description": {
+        "it": "Dalla Cena in Emmaus alla Deposizione: come Caravaggio porta i racconti del Vangelo tra la gente comune.",
+        "en": "From the Supper at Emmaus to the Entombment: how Caravaggio brings Gospel stories among ordinary people."
+      },
+      "duration": "47 min",
+      "artworkIds": [
+        "cena-emmaus-londra",
+        "incredulita-tommaso",
+        "cattura-cristo",
+        "sacrificio-isacco",
+        "deposizione",
+        "morte-vergine",
+        "ecce-homo"
+      ],
+      "exhibitionId": "caravaggio-roma",
+      "tagId": "sacro"
+    },
+    {
+      "id": "scuderie-martirio",
+      "venueId": "scuderie",
+      "kind": "theme",
+      "title": {
+        "it": "Martirio e luce",
+        "en": "Martyrdom and light"
+      },
+      "description": {
+        "it": "Le scene più drammatiche, tra i due piani: la luce che taglia il buio nel momento della violenza.",
+        "en": "The most dramatic scenes, across both floors: light cutting through the dark at the moment of violence."
+      },
+      "duration": "29 min",
+      "artworkIds": [
+        "santa-caterina",
+        "flagellazione",
+        "salome",
+        "martirio-orsola"
+      ],
+      "exhibitionId": "caravaggio-roma",
+      "tagId": "martirio"
+    }
+  ],
+  "indoorMaps": [
+    {
+      "venueId": "scuderie",
+      "width": 56,
+      "height": 70,
+      "entrance": "0:entrance",
+      "positioning": "artwork",
+      "floors": [
+        {
+          "name": "Primo piano",
+          "rooms": [
+            {
+              "id": "corr",
+              "name": {
+                "it": "Corridoio",
+                "en": "Corridor"
+              },
+              "kind": "corridor",
+              "x": 0.4,
+              "y": 0.03,
+              "w": 0.2,
+              "h": 0.79
+            },
+            {
+              "id": "lobby",
+              "name": {
+                "it": "Atrio",
+                "en": "Lobby"
+              },
+              "kind": "lobby",
+              "x": 0.02,
+              "y": 0.82,
+              "w": 0.96,
+              "h": 0.17
+            },
+            {
+              "id": "r0",
+              "name": {
+                "it": "Sala 1",
+                "en": "Room 1"
+              },
+              "kind": "room",
+              "x": 0.02,
+              "y": 0.55,
+              "w": 0.38,
+              "h": 0.25
+            },
+            {
+              "id": "r1",
+              "name": {
+                "it": "Sala 2",
+                "en": "Room 2"
+              },
+              "kind": "room",
+              "x": 0.02,
+              "y": 0.3,
+              "w": 0.38,
+              "h": 0.25,
+              "sensory": {
+                "crowd": "high",
+                "note": {
+                  "it": "La sala più visitata: meglio entrare la mattina presto.",
+                  "en": "The most visited room: best early in the morning."
+                }
+              }
+            },
+            {
+              "id": "r2",
+              "name": {
+                "it": "Sala 3",
+                "en": "Room 3"
+              },
+              "kind": "room",
+              "x": 0.02,
+              "y": 0.05,
+              "w": 0.38,
+              "h": 0.25
+            },
+            {
+              "id": "r3",
+              "name": {
+                "it": "Sala 4",
+                "en": "Room 4"
+              },
+              "kind": "room",
+              "x": 0.6,
+              "y": 0.05,
+              "w": 0.38,
+              "h": 0.375
+            },
+            {
+              "id": "r4",
+              "name": {
+                "it": "Sala 5",
+                "en": "Room 5"
+              },
+              "kind": "room",
+              "x": 0.6,
+              "y": 0.425,
+              "w": 0.38,
+              "h": 0.375,
+              "sensory": {
+                "noise": "medium",
+                "note": {
+                  "it": "Video con audio in sala.",
+                  "en": "Video with sound in the room."
+                }
+              }
+            }
+          ],
+          "nodes": [
+            {
+              "id": "0:dr0",
+              "x": 0.4,
+              "y": 0.675,
+              "room": "r0"
+            },
+            {
+              "id": "0:r0",
+              "x": 0.21,
+              "y": 0.675,
+              "room": "r0"
+            },
+            {
+              "id": "0:dr1",
+              "x": 0.4,
+              "y": 0.425,
+              "room": "r1"
+            },
+            {
+              "id": "0:r1",
+              "x": 0.21,
+              "y": 0.425,
+              "room": "r1"
+            },
+            {
+              "id": "0:dr2",
+              "x": 0.4,
+              "y": 0.175,
+              "room": "r2"
+            },
+            {
+              "id": "0:r2",
+              "x": 0.21,
+              "y": 0.175,
+              "room": "r2"
+            },
+            {
+              "id": "0:dr3",
+              "x": 0.6,
+              "y": 0.2375,
+              "room": "r3"
+            },
+            {
+              "id": "0:r3",
+              "x": 0.79,
+              "y": 0.2375,
+              "room": "r3"
+            },
+            {
+              "id": "0:dr4",
+              "x": 0.6,
+              "y": 0.6125,
+              "room": "r4"
+            },
+            {
+              "id": "0:r4",
+              "x": 0.79,
+              "y": 0.6125,
+              "room": "r4"
+            },
+            {
+              "id": "0:cB",
+              "x": 0.5,
+              "y": 0.8,
+              "landmark": {
+                "it": "Inizio del corridoio: il pavimento passa dal marmo al legno, corrimano a destra.",
+                "en": "Start of the corridor: the floor changes from marble to wood, handrail on the right."
+              }
+            },
+            {
+              "id": "0:c0",
+              "x": 0.5,
+              "y": 0.675
+            },
+            {
+              "id": "0:c1",
+              "x": 0.5,
+              "y": 0.6125
+            },
+            {
+              "id": "0:c2",
+              "x": 0.5,
+              "y": 0.425,
+              "landmark": {
+                "it": "Metà del corridoio: panche a sinistra, si sente il ronzio del climatizzatore.",
+                "en": "Middle of the corridor: benches on the left, you can hear the air conditioning hum."
+              }
+            },
+            {
+              "id": "0:c3",
+              "x": 0.5,
+              "y": 0.2375
+            },
+            {
+              "id": "0:c4",
+              "x": 0.5,
+              "y": 0.175
+            },
+            {
+              "id": "0:cT",
+              "x": 0.5,
+              "y": 0.05,
+              "landmark": {
+                "it": "Fine del corridoio: davanti a te una porta con maniglione antipanico.",
+                "en": "End of the corridor: a door with a push bar is ahead of you."
+              }
+            },
+            {
+              "id": "0:L",
+              "x": 0.5,
+              "y": 0.9,
+              "landmark": {
+                "it": "Atrio: davanti a te il banco informazioni; a terra inizia il percorso tattile.",
+                "en": "Lobby: the information desk is ahead of you; the tactile path starts on the floor."
+              }
+            }
+          ],
+          "edges": [
+            {
+              "a": "0:dr0",
+              "b": "0:r0"
+            },
+            {
+              "a": "0:dr1",
+              "b": "0:r1"
+            },
+            {
+              "a": "0:dr2",
+              "b": "0:r2"
+            },
+            {
+              "a": "0:dr3",
+              "b": "0:r3"
+            },
+            {
+              "a": "0:dr4",
+              "b": "0:r4"
+            },
+            {
+              "a": "0:cB",
+              "b": "0:c0",
+              "tactile": true,
+              "seats": false
+            },
+            {
+              "a": "0:c0",
+              "b": "0:c1",
+              "tactile": true,
+              "seats": false
+            },
+            {
+              "a": "0:c1",
+              "b": "0:c2",
+              "tactile": true,
+              "seats": true
+            },
+            {
+              "a": "0:c2",
+              "b": "0:c3",
+              "tactile": true,
+              "seats": true
+            },
+            {
+              "a": "0:c3",
+              "b": "0:c4",
+              "tactile": true,
+              "seats": false
+            },
+            {
+              "a": "0:c4",
+              "b": "0:cT",
+              "tactile": true,
+              "seats": false
+            },
+            {
+              "a": "0:c0",
+              "b": "0:dr0",
+              "door": {
+                "side": "ahead",
+                "opening": "push",
+                "heavy": true
+              }
+            },
+            {
+              "a": "0:c2",
+              "b": "0:dr1"
+            },
+            {
+              "a": "0:c4",
+              "b": "0:dr2"
+            },
+            {
+              "a": "0:c3",
+              "b": "0:dr3",
+              "narrow": true
+            },
+            {
+              "a": "0:c1",
+              "b": "0:dr4"
+            },
+            {
+              "a": "0:L",
+              "b": "0:cB",
+              "tactile": true,
+              "door": {
+                "side": "ahead",
+                "opening": "automatic"
+              }
+            },
+            {
+              "a": "0:entrance",
+              "b": "0:L",
+              "open": true,
+              "tactile": true
+            },
+            {
+              "a": "0:info",
+              "b": "0:L",
+              "open": true,
+              "tactile": true
+            },
+            {
+              "a": "0:cloakroom",
+              "b": "0:L",
+              "open": true,
+              "tactile": false
+            },
+            {
+              "a": "0:wheelchair",
+              "b": "0:L",
+              "open": true,
+              "tactile": false
+            },
+            {
+              "a": "0:tactile_map",
+              "b": "0:L",
+              "open": true,
+              "tactile": true
+            },
+            {
+              "a": "0:accessible_wc",
+              "b": "0:L",
+              "open": true,
+              "tactile": false
+            },
+            {
+              "a": "0:wc",
+              "b": "0:L",
+              "open": true,
+              "tactile": false
+            },
+            {
+              "a": "0:bookshop",
+              "b": "0:L",
+              "open": true,
+              "tactile": false
+            },
+            {
+              "a": "0:seating",
+              "b": "0:L",
+              "open": true,
+              "tactile": false
+            },
+            {
+              "a": "0:seating-2",
+              "b": "0:c2",
+              "open": false,
+              "tactile": false
+            },
+            {
+              "a": "0:lift-a",
+              "b": "0:L",
+              "open": true,
+              "tactile": true
+            },
+            {
+              "a": "0:stairs",
+              "b": "0:L",
+              "open": true,
+              "tactile": false
+            },
+            {
+              "a": "0:emergency_exit",
+              "b": "0:cT",
+              "open": false,
+              "tactile": false
+            },
+            {
+              "a": "0:entrance",
+              "b": "0:info",
+              "open": true
+            },
+            {
+              "a": "0:entrance",
+              "b": "0:cloakroom",
+              "open": true
+            },
+            {
+              "a": "0:entrance",
+              "b": "0:wheelchair",
+              "open": true
+            },
+            {
+              "a": "0:entrance",
+              "b": "0:tactile_map",
+              "open": true
+            },
+            {
+              "a": "0:entrance",
+              "b": "0:accessible_wc",
+              "open": true
+            },
+            {
+              "a": "0:entrance",
+              "b": "0:wc",
+              "open": true
+            },
+            {
+              "a": "0:entrance",
+              "b": "0:bookshop",
+              "open": true
+            },
+            {
+              "a": "0:entrance",
+              "b": "0:seating",
+              "open": true
+            },
+            {
+              "a": "0:entrance",
+              "b": "0:lift-a",
+              "open": true
+            },
+            {
+              "a": "0:entrance",
+              "b": "0:stairs",
+              "open": true
+            },
+            {
+              "a": "0:info",
+              "b": "0:cloakroom",
+              "open": true
+            },
+            {
+              "a": "0:info",
+              "b": "0:wheelchair",
+              "open": true
+            },
+            {
+              "a": "0:info",
+              "b": "0:tactile_map",
+              "open": true
+            },
+            {
+              "a": "0:info",
+              "b": "0:accessible_wc",
+              "open": true
+            },
+            {
+              "a": "0:info",
+              "b": "0:wc",
+              "open": true
+            },
+            {
+              "a": "0:info",
+              "b": "0:bookshop",
+              "open": true
+            },
+            {
+              "a": "0:info",
+              "b": "0:seating",
+              "open": true
+            },
+            {
+              "a": "0:info",
+              "b": "0:lift-a",
+              "open": true
+            },
+            {
+              "a": "0:info",
+              "b": "0:stairs",
+              "open": true
+            },
+            {
+              "a": "0:cloakroom",
+              "b": "0:wheelchair",
+              "open": true
+            },
+            {
+              "a": "0:cloakroom",
+              "b": "0:tactile_map",
+              "open": true
+            },
+            {
+              "a": "0:cloakroom",
+              "b": "0:accessible_wc",
+              "open": true
+            },
+            {
+              "a": "0:cloakroom",
+              "b": "0:wc",
+              "open": true
+            },
+            {
+              "a": "0:cloakroom",
+              "b": "0:bookshop",
+              "open": true
+            },
+            {
+              "a": "0:cloakroom",
+              "b": "0:seating",
+              "open": true
+            },
+            {
+              "a": "0:cloakroom",
+              "b": "0:lift-a",
+              "open": true
+            },
+            {
+              "a": "0:cloakroom",
+              "b": "0:stairs",
+              "open": true
+            },
+            {
+              "a": "0:wheelchair",
+              "b": "0:tactile_map",
+              "open": true
+            },
+            {
+              "a": "0:wheelchair",
+              "b": "0:accessible_wc",
+              "open": true
+            },
+            {
+              "a": "0:wheelchair",
+              "b": "0:wc",
+              "open": true
+            },
+            {
+              "a": "0:wheelchair",
+              "b": "0:bookshop",
+              "open": true
+            },
+            {
+              "a": "0:wheelchair",
+              "b": "0:seating",
+              "open": true
+            },
+            {
+              "a": "0:wheelchair",
+              "b": "0:lift-a",
+              "open": true
+            },
+            {
+              "a": "0:wheelchair",
+              "b": "0:stairs",
+              "open": true
+            },
+            {
+              "a": "0:tactile_map",
+              "b": "0:accessible_wc",
+              "open": true
+            },
+            {
+              "a": "0:tactile_map",
+              "b": "0:wc",
+              "open": true
+            },
+            {
+              "a": "0:tactile_map",
+              "b": "0:bookshop",
+              "open": true
+            },
+            {
+              "a": "0:tactile_map",
+              "b": "0:seating",
+              "open": true
+            },
+            {
+              "a": "0:tactile_map",
+              "b": "0:lift-a",
+              "open": true
+            },
+            {
+              "a": "0:tactile_map",
+              "b": "0:stairs",
+              "open": true
+            },
+            {
+              "a": "0:accessible_wc",
+              "b": "0:wc",
+              "open": true
+            },
+            {
+              "a": "0:accessible_wc",
+              "b": "0:bookshop",
+              "open": true
+            },
+            {
+              "a": "0:accessible_wc",
+              "b": "0:seating",
+              "open": true
+            },
+            {
+              "a": "0:accessible_wc",
+              "b": "0:lift-a",
+              "open": true
+            },
+            {
+              "a": "0:accessible_wc",
+              "b": "0:stairs",
+              "open": true
+            },
+            {
+              "a": "0:wc",
+              "b": "0:bookshop",
+              "open": true
+            },
+            {
+              "a": "0:wc",
+              "b": "0:seating",
+              "open": true
+            },
+            {
+              "a": "0:wc",
+              "b": "0:lift-a",
+              "open": true
+            },
+            {
+              "a": "0:wc",
+              "b": "0:stairs",
+              "open": true
+            },
+            {
+              "a": "0:bookshop",
+              "b": "0:seating",
+              "open": true
+            },
+            {
+              "a": "0:bookshop",
+              "b": "0:lift-a",
+              "open": true
+            },
+            {
+              "a": "0:bookshop",
+              "b": "0:stairs",
+              "open": true
+            },
+            {
+              "a": "0:seating",
+              "b": "0:lift-a",
+              "open": true
+            },
+            {
+              "a": "0:seating",
+              "b": "0:stairs",
+              "open": true
+            },
+            {
+              "a": "0:lift-a",
+              "b": "0:stairs",
+              "open": true
+            }
+          ],
+          "pois": [
+            {
+              "id": "0:entrance",
+              "type": "entrance",
+              "name": {
+                "it": "Ingresso e uscita",
+                "en": "Entrance and exit"
+              },
+              "x": 0.5,
+              "y": 0.985,
+              "node": "0:L",
+              "note": {
+                "it": "Ingresso senza gradini con porta automatica. Personale di accoglienza sempre presente.",
+                "en": "Step-free entrance with automatic door. Reception staff always present."
+              }
+            },
+            {
+              "id": "0:info",
+              "type": "info",
+              "name": {
+                "it": "Biglietteria e informazioni",
+                "en": "Tickets and information"
+              },
+              "x": 0.08,
+              "y": 0.86,
+              "node": "0:L",
+              "note": {
+                "it": "Bancone ribassato e anello a induzione per gli apparecchi acustici.",
+                "en": "Lowered counter and induction loop for hearing aids."
+              }
+            },
+            {
+              "id": "0:cloakroom",
+              "type": "cloakroom",
+              "name": {
+                "it": "Guardaroba",
+                "en": "Cloakroom"
+              },
+              "x": 0.08,
+              "y": 0.95,
+              "node": "0:L",
+              "note": {
+                "it": "Gratuito. Zaini e ombrelli si lasciano qui.",
+                "en": "Free. Backpacks and umbrellas are left here."
+              }
+            },
+            {
+              "id": "0:wheelchair",
+              "type": "wheelchair",
+              "name": {
+                "it": "Prestito sedie a rotelle",
+                "en": "Wheelchair loan"
+              },
+              "x": 0.2,
+              "y": 0.95,
+              "node": "0:L",
+              "note": {
+                "it": "Sedie a rotelle e sgabelli pieghevoli in prestito gratuito: chiedere al guardaroba.",
+                "en": "Wheelchairs and folding stools on free loan: ask at the cloakroom."
+              }
+            },
+            {
+              "id": "0:tactile_map",
+              "type": "tactile_map",
+              "name": {
+                "it": "Mappa tattile",
+                "en": "Tactile map"
+              },
+              "x": 0.32,
+              "y": 0.95,
+              "node": "0:L",
+              "note": {
+                "it": "Mappa a rilievo con scritte in braille e caratteri ingranditi.",
+                "en": "Raised map with braille and large print."
+              }
+            },
+            {
+              "id": "0:accessible_wc",
+              "type": "accessible_wc",
+              "name": {
+                "it": "Bagno accessibile",
+                "en": "Accessible toilet"
+              },
+              "x": 0.68,
+              "y": 0.95,
+              "node": "0:L",
+              "note": {
+                "it": "Porta larga 90 cm, maniglioni, campanello di chiamata.",
+                "en": "90 cm door, grab bars, call button."
+              }
+            },
+            {
+              "id": "0:wc",
+              "type": "wc",
+              "name": {
+                "it": "Bagni",
+                "en": "Toilets"
+              },
+              "x": 0.8,
+              "y": 0.95,
+              "node": "0:L"
+            },
+            {
+              "id": "0:bookshop",
+              "type": "bookshop",
+              "name": "Bookshop",
+              "x": 0.92,
+              "y": 0.95,
+              "node": "0:L"
+            },
+            {
+              "id": "0:seating",
+              "type": "seating",
+              "name": {
+                "it": "Sedute",
+                "en": "Seating"
+              },
+              "x": 0.92,
+              "y": 0.86,
+              "node": "0:L",
+              "note": {
+                "it": "Panche con schienale.",
+                "en": "Benches with backrest."
+              }
+            },
+            {
+              "id": "0:seating-2",
+              "type": "seating",
+              "name": {
+                "it": "Sedute",
+                "en": "Seating"
+              },
+              "x": 0.53,
+              "y": 0.425,
+              "node": "0:c2",
+              "note": {
+                "it": "Panche con schienale.",
+                "en": "Benches with backrest."
+              }
+            },
+            {
+              "id": "0:lift-a",
+              "type": "lift",
+              "name": {
+                "it": "Ascensore",
+                "en": "Lift"
+              },
+              "x": 0.38,
+              "y": 0.86,
+              "node": "0:L",
+              "note": {
+                "it": "Pulsantiera con braille a destra della porta; annuncio vocale del piano.",
+                "en": "Braille buttons to the right of the door; floors are announced."
+              }
+            },
+            {
+              "id": "0:stairs",
+              "type": "stairs",
+              "name": {
+                "it": "Scale",
+                "en": "Stairs"
+              },
+              "x": 0.62,
+              "y": 0.86,
+              "node": "0:L",
+              "note": {
+                "it": "22 gradini con corrimano su entrambi i lati; fascia tattile all’inizio e alla fine.",
+                "en": "22 steps with handrails on both sides; tactile strip at the top and bottom."
+              }
+            },
+            {
+              "id": "0:emergency_exit",
+              "type": "emergency_exit",
+              "name": {
+                "it": "Uscita di emergenza",
+                "en": "Emergency exit"
+              },
+              "x": 0.55,
+              "y": 0.015,
+              "node": "0:cT",
+              "note": {
+                "it": "Porta con maniglione antipanico; segnale luminoso e acustico.",
+                "en": "Panic-bar door; light and sound signal."
+              }
+            }
+          ]
+        },
+        {
+          "name": "Secondo piano",
+          "rooms": [
+            {
+              "id": "corr",
+              "name": {
+                "it": "Corridoio",
+                "en": "Corridor"
+              },
+              "kind": "corridor",
+              "x": 0.4,
+              "y": 0.03,
+              "w": 0.2,
+              "h": 0.79
+            },
+            {
+              "id": "lobby",
+              "name": {
+                "it": "Pianerottolo",
+                "en": "Landing"
+              },
+              "kind": "lobby",
+              "x": 0.02,
+              "y": 0.82,
+              "w": 0.96,
+              "h": 0.17
+            },
+            {
+              "id": "r0",
+              "name": {
+                "it": "Sala 6",
+                "en": "Room 6"
+              },
+              "kind": "room",
+              "x": 0.02,
+              "y": 0.05,
+              "w": 0.38,
+              "h": 0.75
+            },
+            {
+              "id": "r1",
+              "name": {
+                "it": "Sala 7",
+                "en": "Room 7"
+              },
+              "kind": "room",
+              "x": 0.6,
+              "y": 0.05,
+              "w": 0.38,
+              "h": 0.75,
+              "sensory": {
+                "crowd": "medium"
+              }
+            }
+          ],
+          "nodes": [
+            {
+              "id": "1:dr0",
+              "x": 0.4,
+              "y": 0.425,
+              "room": "r0"
+            },
+            {
+              "id": "1:r0",
+              "x": 0.21,
+              "y": 0.425,
+              "room": "r0"
+            },
+            {
+              "id": "1:dr1",
+              "x": 0.6,
+              "y": 0.425,
+              "room": "r1"
+            },
+            {
+              "id": "1:r1",
+              "x": 0.79,
+              "y": 0.425,
+              "room": "r1"
+            },
+            {
+              "id": "1:cB",
+              "x": 0.5,
+              "y": 0.8,
+              "landmark": {
+                "it": "Inizio del corridoio: tappeto a terra, i passi diventano silenziosi.",
+                "en": "Start of the corridor: carpet on the floor, footsteps become quiet."
+              }
+            },
+            {
+              "id": "1:c0",
+              "x": 0.5,
+              "y": 0.425
+            },
+            {
+              "id": "1:cT",
+              "x": 0.5,
+              "y": 0.05
+            },
+            {
+              "id": "1:L",
+              "x": 0.5,
+              "y": 0.9,
+              "landmark": {
+                "it": "Pianerottolo: profumo di caffè dalla caffetteria a sinistra.",
+                "en": "Landing: smell of coffee from the café on the left."
+              }
+            }
+          ],
+          "edges": [
+            {
+              "a": "1:dr0",
+              "b": "1:r0"
+            },
+            {
+              "a": "1:dr1",
+              "b": "1:r1"
+            },
+            {
+              "a": "1:cB",
+              "b": "1:c0",
+              "tactile": true,
+              "seats": true
+            },
+            {
+              "a": "1:c0",
+              "b": "1:cT",
+              "tactile": true,
+              "seats": true
+            },
+            {
+              "a": "1:c0",
+              "b": "1:dr0"
+            },
+            {
+              "a": "1:c0",
+              "b": "1:dr1"
+            },
+            {
+              "a": "1:L",
+              "b": "1:cB",
+              "tactile": true,
+              "door": {
+                "side": "ahead",
+                "opening": "push"
+              }
+            },
+            {
+              "a": "1:cafe",
+              "b": "1:L",
+              "open": true,
+              "tactile": false
+            },
+            {
+              "a": "1:accessible_wc",
+              "b": "1:L",
+              "open": true,
+              "tactile": false
+            },
+            {
+              "a": "1:seating",
+              "b": "1:c0",
+              "open": false,
+              "tactile": false
+            },
+            {
+              "a": "1:quiet_room",
+              "b": "1:L",
+              "open": true,
+              "tactile": false
+            },
+            {
+              "a": "1:lift-a",
+              "b": "1:L",
+              "open": true,
+              "tactile": true
+            },
+            {
+              "a": "1:stairs",
+              "b": "1:L",
+              "open": true,
+              "tactile": false
+            },
+            {
+              "a": "1:emergency_exit",
+              "b": "1:cT",
+              "open": false,
+              "tactile": false
+            },
+            {
+              "a": "1:cafe",
+              "b": "1:accessible_wc",
+              "open": true
+            },
+            {
+              "a": "1:cafe",
+              "b": "1:quiet_room",
+              "open": true
+            },
+            {
+              "a": "1:cafe",
+              "b": "1:lift-a",
+              "open": true
+            },
+            {
+              "a": "1:cafe",
+              "b": "1:stairs",
+              "open": true
+            },
+            {
+              "a": "1:accessible_wc",
+              "b": "1:quiet_room",
+              "open": true
+            },
+            {
+              "a": "1:accessible_wc",
+              "b": "1:lift-a",
+              "open": true
+            },
+            {
+              "a": "1:accessible_wc",
+              "b": "1:stairs",
+              "open": true
+            },
+            {
+              "a": "1:quiet_room",
+              "b": "1:lift-a",
+              "open": true
+            },
+            {
+              "a": "1:quiet_room",
+              "b": "1:stairs",
+              "open": true
+            },
+            {
+              "a": "1:lift-a",
+              "b": "1:stairs",
+              "open": true
+            }
+          ],
+          "pois": [
+            {
+              "id": "1:cafe",
+              "type": "cafe",
+              "name": {
+                "it": "Caffetteria",
+                "en": "Café"
+              },
+              "x": 0.08,
+              "y": 0.86,
+              "node": "1:L",
+              "note": {
+                "it": "Tavoli ad altezza accessibile.",
+                "en": "Tables at accessible height."
+              }
+            },
+            {
+              "id": "1:accessible_wc",
+              "type": "accessible_wc",
+              "name": {
+                "it": "Bagno accessibile",
+                "en": "Accessible toilet"
+              },
+              "x": 0.08,
+              "y": 0.95,
+              "node": "1:L",
+              "note": {
+                "it": "Porta larga 90 cm, maniglioni, campanello di chiamata.",
+                "en": "90 cm door, grab bars, call button."
+              }
+            },
+            {
+              "id": "1:seating",
+              "type": "seating",
+              "name": {
+                "it": "Sedute",
+                "en": "Seating"
+              },
+              "x": 0.53,
+              "y": 0.425,
+              "node": "1:c0",
+              "note": {
+                "it": "Panche con schienale.",
+                "en": "Benches with backrest."
+              }
+            },
+            {
+              "id": "1:quiet_room",
+              "type": "quiet_room",
+              "name": {
+                "it": "Sala tranquilla",
+                "en": "Quiet room"
+              },
+              "x": 0.2,
+              "y": 0.95,
+              "node": "1:L",
+              "note": {
+                "it": "Luce soffusa e poco rumore: per una pausa durante la visita.",
+                "en": "Soft light and little noise: for a break during the visit."
+              }
+            },
+            {
+              "id": "1:lift-a",
+              "type": "lift",
+              "name": {
+                "it": "Ascensore",
+                "en": "Lift"
+              },
+              "x": 0.38,
+              "y": 0.86,
+              "node": "1:L",
+              "note": {
+                "it": "Pulsantiera con braille a destra della porta; annuncio vocale del piano.",
+                "en": "Braille buttons to the right of the door; floors are announced."
+              }
+            },
+            {
+              "id": "1:stairs",
+              "type": "stairs",
+              "name": {
+                "it": "Scale",
+                "en": "Stairs"
+              },
+              "x": 0.62,
+              "y": 0.86,
+              "node": "1:L",
+              "note": {
+                "it": "22 gradini con corrimano su entrambi i lati; fascia tattile all’inizio e alla fine.",
+                "en": "22 steps with handrails on both sides; tactile strip at the top and bottom."
+              }
+            },
+            {
+              "id": "1:emergency_exit",
+              "type": "emergency_exit",
+              "name": {
+                "it": "Uscita di emergenza",
+                "en": "Emergency exit"
+              },
+              "x": 0.55,
+              "y": 0.015,
+              "node": "1:cT",
+              "note": {
+                "it": "Porta con maniglione antipanico; segnale luminoso e acustico.",
+                "en": "Panic-bar door; light and sound signal."
+              }
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "a": "0:lift-a",
+          "b": "1:lift-a",
+          "kind": "lift"
+        },
+        {
+          "a": "0:stairs",
+          "b": "1:stairs",
+          "kind": "stairs",
+          "steps": 22
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "id": "percorsi-tattili",
+      "category": {
+        "it": "Accessibilità",
+        "en": "Accessibility"
+      },
+      "date": "2026-11-24",
+      "title": {
+        "it": "Percorso tattile e visite in LIS",
+        "en": "Tactile route and sign-language tours"
+      },
+      "summary": {
+        "it": "Riproduzioni a rilievo di sei opere e visite con interprete.",
+        "en": "Relief reproductions of six works and interpreted tours."
+      },
+      "body": {
+        "it": "Notizia dimostrativa. Alle Scuderie sono disponibili tavole tattili e un calendario di visite in Lingua dei Segni Italiana.",
+        "en": "Demo news. Tactile boards and Italian Sign Language tours."
+      },
+      "venueIds": [],
+      "links": [
+        {
+          "type": "event",
+          "target": "visita-lis",
+          "label": {
+            "it": "Prenota la visita in LIS",
+            "en": "Book the LIS tour"
+          }
+        }
+      ]
+    },
+    {
+      "id": "visite-serali",
+      "category": {
+        "it": "Avviso",
+        "en": "Notice"
+      },
+      "date": "2026-11-20",
+      "title": {
+        "it": "Visite serali nel weekend",
+        "en": "Weekend evening openings"
+      },
+      "summary": {
+        "it": "Il sabato alcune sedi restano aperte fino alle 22.",
+        "en": "Some venues open until 10pm on Saturdays."
+      },
+      "body": {
+        "it": "Fino alla fine della mostra, il sabato Palazzo Barberini e Galleria Corsini prolungano l'apertura fino alle 22:00 (orari dimostrativi).",
+        "en": "On Saturdays some venues stay open until 10pm (demo hours)."
+      },
+      "venueIds": [],
+      "links": [
+        {
+          "type": "event",
+          "target": "serale-borghese"
+        }
+      ]
+    },
+    {
+      "id": "nuovi-prestiti",
+      "category": {
+        "it": "Novità",
+        "en": "News"
+      },
+      "date": "2026-11-12",
+      "title": {
+        "it": "Quindici capolavori dal mondo alle Scuderie",
+        "en": "Fifteen masterpieces from around the world"
+      },
+      "summary": {
+        "it": "Dalla Cattura di Cristo di Dublino alla Morte della Vergine del Louvre.",
+        "en": "From Dublin's Taking of Christ to the Louvre's Death of the Virgin."
+      },
+      "body": {
+        "it": "Notizia dimostrativa: i prestiti sono immaginari. La sezione delle Scuderie si arricchisce di quindici opere provenienti da musei europei e americani.",
+        "en": "Demo news: loans are imaginary."
+      },
+      "venueIds": [],
+      "links": [
+        {
+          "type": "venue",
+          "target": "scuderie"
+        },
+        {
+          "type": "exhibition",
+          "target": "caravaggio-roma"
+        }
+      ]
+    },
+    {
+      "id": "audioguida-en",
+      "category": {
+        "it": "Servizi",
+        "en": "Services"
+      },
+      "date": "2026-11-02",
+      "title": {
+        "it": "Audioguida anche in inglese",
+        "en": "Audio guide now in English"
+      },
+      "summary": {
+        "it": "Le tracce principali sono disponibili in inglese; altre lingue in arrivo.",
+        "en": "Main tracks now available in English."
+      },
+      "body": {
+        "it": "Le tracce dedicate ai capolavori sono ora disponibili anche in inglese. Si cambia lingua dal profilo o direttamente dal lettore audio.",
+        "en": "Masterpiece tracks are now available in English."
+      },
+      "venueIds": []
+    },
+    {
+      "id": "pass-unico",
+      "category": {
+        "it": "Novità",
+        "en": "News"
+      },
+      "date": "2026-10-10",
+      "title": {
+        "it": "Un solo pass per otto sedi",
+        "en": "One pass for eight venues"
+      },
+      "summary": {
+        "it": "Il Caravaggio Pass include ingressi, audioguida e contenuti esclusivi in sede.",
+        "en": "The Caravaggio Pass includes entries, audio guide and on-site content."
+      },
+      "body": {
+        "it": "Con il Caravaggio Pass si accede a tutte le sedi aderenti per 72 ore dalla prima validazione. Nelle chiese, dove l'ingresso è libero, il pass sblocca l'audioguida e i contenuti esclusivi disponibili solo in presenza.",
+        "en": "The Caravaggio Pass gives access to all venues for 72 hours from first validation."
+      },
+      "venueIds": []
+    },
+    {
+      "id": "prevendite",
+      "category": {
+        "it": "Biglietti",
+        "en": "Tickets"
+      },
+      "date": "2026-09-25",
+      "title": {
+        "it": "Al via le prevendite del Caravaggio Pass",
+        "en": "Caravaggio Pass pre-sales open"
+      },
+      "summary": {
+        "it": "Pass acquistabile in app con data di visita a scelta.",
+        "en": "Buy in the app and choose your date."
+      },
+      "body": {
+        "it": "Notizia dimostrativa. Il pass dura 72 ore dalla prima validazione e comprende audioguida e contenuti in sede.",
+        "en": "Demo news. The pass lasts 72 hours from first validation."
+      },
+      "venueIds": [],
+      "links": [
+        {
+          "type": "ticket",
+          "target": "caravaggio-pass"
+        }
+      ]
+    },
+    {
+      "id": "presentazione",
+      "category": {
+        "it": "Comunicato",
+        "en": "Press"
+      },
+      "date": "2026-09-18",
+      "title": {
+        "it": "Presentata «Caravaggio a Roma»",
+        "en": "'Caravaggio in Rome' presented"
+      },
+      "summary": {
+        "it": "Nove sedi, una mostra: il progetto illustrato in Campidoglio.",
+        "en": "Nine venues, one exhibition."
+      },
+      "body": {
+        "it": "Notizia dimostrativa. Il comitato scientifico ha presentato il percorso diffuso che collega le Scuderie del Quirinale alle chiese e ai musei del centro storico.",
+        "en": "Demo news. The scientific committee presented the city-wide route."
+      },
+      "venueIds": []
+    }
+  ],
+  "events": [
+    {
+      "id": "anteprima-stampa",
+      "category": {
+        "it": "Inaugurazione",
+        "en": "Opening"
+      },
+      "title": {
+        "it": "Inaugurazione alle Scuderie",
+        "en": "Opening night at the Scuderie"
+      },
+      "summary": {
+        "it": "Serata di apertura con il comitato scientifico.",
+        "en": "Opening evening with the scientific committee."
+      },
+      "body": {
+        "it": "Evento concluso, consultabile in archivio.",
+        "en": "Past event, available in the archive."
+      },
+      "date": "2026-10-14",
+      "time": "19:00",
+      "venueId": "scuderie",
+      "price": 0,
+      "bookable": false
+    },
+    {
+      "id": "concerto-del-monte",
+      "category": {
+        "it": "Concerto",
+        "en": "Concert"
+      },
+      "title": {
+        "it": "La musica del cardinal Del Monte",
+        "en": "Music for Cardinal Del Monte"
+      },
+      "summary": {
+        "it": "Madrigali e mottetti dai quadri di Caravaggio.",
+        "en": "Madrigals and motets from Caravaggio's paintings."
+      },
+      "body": {
+        "it": "Evento concluso: un ensemble ha eseguito le musiche leggibili negli spartiti dipinti.",
+        "en": "Past event."
+      },
+      "date": "2026-11-08",
+      "time": "20:30",
+      "venueId": "doria-pamphilj",
+      "price": 15,
+      "priceReduced": 10,
+      "access": [
+        "wheelchair",
+        "hearing_loop"
+      ],
+      "bookable": true
+    },
+    {
+      "id": "sabato-scuderie",
+      "category": {
+        "it": "Apertura serale",
+        "en": "Late opening"
+      },
+      "title": {
+        "it": "Sabato sera alle Scuderie",
+        "en": "Saturday nights at the Scuderie"
+      },
+      "summary": {
+        "it": "Apertura prolungata fino alle 22:30 con visita guidata alle 21.",
+        "en": "Open until 10:30pm with a guided tour at 9pm."
+      },
+      "body": {
+        "it": "Ogni sabato le Scuderie restano aperte fino a tarda sera. Alle 21 una visita guidata di 45 minuti dedicata alle opere in prestito.",
+        "en": "Every Saturday, open late with a 45-minute guided tour at 9pm."
+      },
+      "date": "2026-11-28",
+      "time": "21:00",
+      "venueId": "scuderie",
+      "price": 0,
+      "access": [
+        "wheelchair",
+        "audio_description"
+      ],
+      "bookable": true
+    },
+    {
+      "id": "laboratorio-ritratto",
+      "category": {
+        "it": "Laboratorio",
+        "en": "Workshop"
+      },
+      "title": {
+        "it": "Il ritratto al lume di candela",
+        "en": "Portraits by candlelight"
+      },
+      "summary": {
+        "it": "Ogni domenica: disegno dal vero con una sola fonte di luce.",
+        "en": "Every Sunday: life drawing with a single light."
+      },
+      "body": {
+        "it": "Laboratorio ricorrente per adulti, scegli la domenica.",
+        "en": "Recurring workshop, choose your Sunday."
+      },
+      "date": "2026-11-29",
+      "time": "16:00",
+      "venueId": "scuderie",
+      "price": 15,
+      "endDate": "2027-02-21",
+      "weekdays": [
+        7
+      ],
+      "priceReduced": 10,
+      "access": [
+        "tactile",
+        "easy_read"
+      ],
+      "bookable": true,
+      "timeSlots": [
+        "10:00–11:30",
+        "16:00–17:30"
+      ],
+      "variants": [
+        {
+          "id": "intero",
+          "label": {
+            "it": "Intero",
+            "en": "Full"
+          },
+          "price": 15,
+          "description": {
+            "it": "Adulti",
+            "en": "Adults"
+          }
+        },
+        {
+          "id": "ridotto",
+          "label": {
+            "it": "Ridotto",
+            "en": "Reduced"
+          },
+          "price": 10,
+          "description": {
+            "it": "Under 26 e over 65",
+            "en": "Under 26 and over 65"
+          }
+        },
+        {
+          "id": "accompagnatore",
+          "label": {
+            "it": "Accompagnatore",
+            "en": "Companion"
+          },
+          "price": 0,
+          "description": {
+            "it": "Di una persona con disabilità",
+            "en": "Of a person with disabilities"
+          }
+        }
+      ]
+    },
+    {
+      "id": "conferenza-roma-1600",
+      "category": {
+        "it": "Conferenza",
+        "en": "Talk"
+      },
+      "title": {
+        "it": "Caravaggio e la Roma del 1600",
+        "en": "Caravaggio and Rome in 1600"
+      },
+      "summary": {
+        "it": "Committenti, rivali e osterie: la città che ha formato il pittore.",
+        "en": "Patrons, rivals and taverns: the city that shaped the painter."
+      },
+      "body": {
+        "it": "Un incontro per raccontare il contesto sociale e artistico della Roma giubilare: i cardinali collezionisti, le botteghe, le rivalità e i processi.",
+        "en": "The social and artistic context of Jubilee Rome."
+      },
+      "date": "2026-12-04",
+      "time": "18:00",
+      "venueId": "barberini",
+      "price": 0,
+      "access": [
+        "wheelchair",
+        "hearing_loop"
+      ],
+      "bookable": true
+    },
+    {
+      "id": "serale-borghese",
+      "category": {
+        "it": "Visita guidata",
+        "en": "Guided tour"
+      },
+      "title": {
+        "it": "Caravaggio di sera alla Borghese",
+        "en": "Caravaggio by night at the Borghese"
+      },
+      "summary": {
+        "it": "Visita in piccoli gruppi nella Sala del Sileno a museo chiuso.",
+        "en": "Small-group visit after hours."
+      },
+      "body": {
+        "it": "Un'ora davanti alle sei tele, con una guida e luci ridotte, per osservare il chiaroscuro come lo pensava il pittore.",
+        "en": "One hour with the six canvases in low light."
+      },
+      "date": "2026-12-12",
+      "time": "20:30",
+      "venueId": "borghese",
+      "price": 15,
+      "access": [
+        "wheelchair"
+      ],
+      "bookable": true
+    },
+    {
+      "id": "lab-luce-ombra",
+      "category": {
+        "it": "Laboratorio",
+        "en": "Workshop"
+      },
+      "title": {
+        "it": "Luce e ombra: laboratorio per famiglie",
+        "en": "Light and shadow: family workshop"
+      },
+      "summary": {
+        "it": "Bambini 6–11 anni: costruiamo una scena con una sola fonte di luce.",
+        "en": "Kids 6–11: build a scene with a single light source."
+      },
+      "body": {
+        "it": "Con torce, sagome e fotocamere, i bambini scoprono come la luce guida lo sguardo nei quadri di Caravaggio.",
+        "en": "With torches and cut-outs, children discover how light guides the eye."
+      },
+      "date": "2026-12-20",
+      "time": "10:30",
+      "venueId": "capitolini",
+      "price": 5,
+      "endDate": "2026-12-22",
+      "access": [
+        "wheelchair",
+        "easy_read",
+        "quiet"
+      ],
+      "bookable": true,
+      "timeSlots": [
+        "10:30–12:00",
+        "15:00–16:30"
+      ],
+      "variants": [
+        {
+          "id": "bambini",
+          "label": {
+            "it": "Bambini 6–12 anni",
+            "en": "Children 6–12"
+          },
+          "price": 5,
+          "description": {
+            "it": "Con un adulto",
+            "en": "With an adult"
+          }
+        },
+        {
+          "id": "adulto",
+          "label": {
+            "it": "Adulto accompagnatore",
+            "en": "Accompanying adult"
+          },
+          "price": 0,
+          "description": {
+            "it": "Uno per bambino",
+            "en": "One per child"
+          }
+        }
+      ]
+    },
+    {
+      "id": "visita-lis",
+      "category": {
+        "it": "Accessibilità",
+        "en": "Accessibility"
+      },
+      "title": {
+        "it": "Visita in LIS alle Scuderie",
+        "en": "Sign-language tour at the Scuderie"
+      },
+      "summary": {
+        "it": "Visita guidata con interprete in Lingua dei Segni Italiana.",
+        "en": "Guided tour with an Italian Sign Language interpreter."
+      },
+      "body": {
+        "it": "Gratuita su prenotazione per persone sorde e accompagnatori.",
+        "en": "Free on booking."
+      },
+      "date": "2027-01-17",
+      "time": "11:00",
+      "venueId": "scuderie",
+      "price": 0,
+      "access": [
+        "lis",
+        "wheelchair"
+      ],
+      "bookable": true
+    }
+  ],
+  "ticketProducts": [
+    {
+      "id": "caravaggio-pass",
+      "exhibitionId": "caravaggio-roma",
+      "name": "Caravaggio Pass",
+      "description": {
+        "it": "Valido 72 ore in tutte le sedi aderenti. Include audioguida e contenuti in sede.",
+        "en": "Valid 72 hours at all venues. Includes audio guide and on-site content."
+      },
+      "variants": [
+        {
+          "id": "intero",
+          "label": {
+            "it": "Intero",
+            "en": "Full"
+          },
+          "price": 25,
+          "description": {
+            "it": "Adulti dai 26 anni",
+            "en": "Adults aged 26+"
+          }
+        },
+        {
+          "id": "ridotto",
+          "label": {
+            "it": "Ridotto 18–25 anni",
+            "en": "Reduced 18–25"
+          },
+          "price": 18,
+          "description": {
+            "it": "Con documento d'identità",
+            "en": "With ID"
+          }
+        },
+        {
+          "id": "gratuito",
+          "label": {
+            "it": "Gratuito under 18",
+            "en": "Free under 18"
+          },
+          "price": 0,
+          "description": {
+            "it": "Con documento d'identità",
+            "en": "With ID"
+          }
+        },
+        {
+          "id": "disabili",
+          "label": {
+            "it": "Persone con disabilità",
+            "en": "People with disabilities"
+          },
+          "price": 0,
+          "description": {
+            "it": "E un accompagnatore, con certificazione all'ingresso",
+            "en": "Plus one companion, with certificate at the entrance"
+          }
+        },
+        {
+          "id": "guide",
+          "label": {
+            "it": "Guide turistiche e giornalisti",
+            "en": "Tour guides and journalists"
+          },
+          "price": 0,
+          "description": {
+            "it": "Con tesserino professionale",
+            "en": "With professional card"
+          }
+        }
+      ],
+      "addOns": [
+        {
+          "id": "catalogo",
+          "label": {
+            "it": "Catalogo digitale",
+            "en": "Digital catalogue"
+          },
+          "price": 6
+        }
+      ],
+      "timeSlots": [
+        "10:00–11:00",
+        "11:00–12:00",
+        "12:00–13:00",
+        "13:00–14:00",
+        "14:00–15:00",
+        "15:00–16:00",
+        "16:00–17:00",
+        "17:00–18:00",
+        "18:00–19:00"
+      ]
+    }
+  ],
+  "territory": {
+    "mapLines": [
+      {
+        "kind": "river",
+        "points": [
+          [
+            41.924,
+            12.47
+          ],
+          [
+            41.915,
+            12.469
+          ],
+          [
+            41.907,
+            12.4705
+          ],
+          [
+            41.902,
+            12.4672
+          ],
+          [
+            41.8985,
+            12.4668
+          ],
+          [
+            41.8945,
+            12.471
+          ],
+          [
+            41.8905,
+            12.4765
+          ],
+          [
+            41.885,
+            12.477
+          ],
+          [
+            41.88,
+            12.473
+          ]
+        ]
+      }
+    ],
+    "name": "Roma"
+  },
+  "tags": {
+    "sacro": {
+      "it": "Soggetto sacro",
+      "en": "Sacred subject"
+    },
+    "profano": {
+      "it": "Soggetto profano",
+      "en": "Secular subject"
+    },
+    "ritratto": {
+      "it": "Ritratto e autoritratto",
+      "en": "Portrait and self-portrait"
+    },
+    "natura-morta": {
+      "it": "Natura morta",
+      "en": "Still life"
+    },
+    "mito": {
+      "it": "Mito e allegoria",
+      "en": "Myth and allegory"
+    },
+    "genere": {
+      "it": "Scena di genere",
+      "en": "Genre scene"
+    },
+    "martirio": {
+      "it": "Martirio e violenza",
+      "en": "Martyrdom and violence"
+    },
+    "in-situ": {
+      "it": "Nel luogo d'origine",
+      "en": "In its original setting"
+    },
+    "prestito": {
+      "it": "Prestito alle Scuderie",
+      "en": "Loan to the Scuderie"
+    },
+    "musica": {
+      "it": "Musica",
+      "en": "Music"
+    }
+  },
+  "demo": {
+    "userEmail": "visitatore@example.org",
+    "userName": "Giulia Bianchi",
+    "tickets": [
+      {
+        "code": "CRV7Q2M8KX",
+        "productId": "caravaggio-pass",
+        "exhibitionId": "caravaggio-roma",
+        "visitDate": "2026-11-08",
+        "purchasedAt": "2026-10-30",
+        "quantities": {
+          "intero": 2
+        },
+        "addOns": [],
+        "total": 50,
+        "usedAt": "2026-11-08T10:20:00"
+      },
+      {
+        "code": "CRVH4T9ZPA",
+        "productId": "caravaggio-pass",
+        "exhibitionId": "caravaggio-roma",
+        "visitDate": "2026-12-06",
+        "purchasedAt": "2026-11-21",
+        "quantities": {
+          "intero": 1,
+          "ridotto": 1,
+          "gratuito": 1
+        },
+        "addOns": [
+          "catalogo"
+        ],
+        "total": 49,
+        "timeSlot": "11:00–12:00"
+      }
+    ],
+    "bookings": [
+      {
+        "eventId": "serale-borghese"
+      },
+      {
+        "eventId": "laboratorio-ritratto",
+        "date": "2026-12-13",
+        "slot": "16:00–17:30",
+        "quantities": {
+          "intero": 1,
+          "ridotto": 1
+        }
+      },
+      {
+        "eventId": "concerto-del-monte"
+      }
+    ],
+    "position": {
+      "lat": 41.9058,
+      "lng": 12.4823,
+      "label": "Piazza di Spagna"
+    }
+  }
+}

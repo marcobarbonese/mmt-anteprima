@@ -1,0 +1,207 @@
+{
+  "clientId": "mira_milano",
+  "appName": "MIRA",
+  "tagline": {
+    "it": "Musei in Rete Milano",
+    "en": "Milan Museum Network"
+  },
+  "icon": "branding/mira_milano/icona.png",
+  "defaultLocale": "it",
+  "locales": [
+    "it",
+    "en"
+  ],
+  "demoBanner": true,
+  "theme": {
+    "brightness": "light",
+    "colors": {
+      "primary": "#0050ED",
+      "onPrimary": "#FFFFFF",
+      "secondary": "#0070C0",
+      "onSecondary": "#FFFFFF",
+      "background": "#EEF2F5",
+      "surface": "#FFFFFF",
+      "surfaceMuted": "#F3F8FB",
+      "onSurface": "#0C0D10",
+      "onSurfaceMuted": "#5B6472",
+      "border": "#DCE6F0",
+      "success": "#1C7950",
+      "warning": "#9D5E00",
+      "heroStart": "#0B3D6B",
+      "heroEnd": "#0070C0",
+      "accent": "#0070C0",
+      "accentSoft": "#EBF4FF",
+      "onAccentSoft": "#0B3D6B",
+      "shadowColor": "#0B3D6B"
+    },
+    "typography": {
+      "headingFamily": "Poppins",
+      "bodyFamily": "Poppins",
+      "scale": 1,
+      "headingWeight": 600,
+      "headingLetterSpacing": -0.02
+    },
+    "shape": {
+      "radiusSmall": 12,
+      "radiusMedium": 18,
+      "radiusLarge": 28
+    },
+    "spacing": {
+      "unit": 4
+    },
+    "style": {
+      "hero": "light",
+      "buttons": "pill",
+      "cards": "elevated",
+      "eyebrows": true,
+      "glassBars": true
+    }
+  },
+  "modules": [
+    "home",
+    "exhibitions",
+    "venues",
+    "indoormap",
+    "artworks",
+    "audioguide",
+    "onsite",
+    "routes",
+    "itineraries",
+    "myitineraries",
+    "explore",
+    "news",
+    "events",
+    "tickets",
+    "scanner",
+    "profile",
+    "newsletter"
+  ],
+  "navigation": [
+    "home",
+    "explore",
+    "tickets",
+    "profile"
+  ],
+  "layout": {
+    "venueDetail": "tabs",
+    "exhibitionDetail": "tabs"
+  },
+  "archive": {
+    "newsCurrentDays": 45,
+    "newsArchiveDays": 730,
+    "eventsArchiveDays": 365
+  },
+  "maps": {
+    "tileUrl": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+    "attribution": "© OpenStreetMap contributors",
+    "maxZoom": 19
+  },
+  "freePreviewMax": 3,
+  "accessibility": {
+    "status": "parziale",
+    "standard": "WCAG 2.1 AA (EN 301 549)",
+    "updated": "2026-11-27",
+    "statementUrl": "https://www.mira-musei.example/accessibilita",
+    "feedbackEmail": "accessibilita@mira-musei.example",
+    "responseDays": 30,
+    "summary": "MIRA · Musei in Rete Milano si impegna a rendere la propria app accessibile, in conformità alla Legge 4/2004 e al D.Lgs. 82/2022. Questa dichiarazione riguarda l'app per iOS e Android e il servizio di biglietteria.",
+    "limits": [
+      "Le audiodescrizioni sono disponibili per le opere principali delle collezioni; le mostre temporanee le avranno dall'inaugurazione.",
+      "Le opere protette da diritto d'autore sono presentate senza immagine: la scheda testuale è comunque completa.",
+      "Le piante delle sale sono schematiche: le opere sono sempre elencate anche in forma testuale."
+    ]
+  },
+  "onboarding": [
+    {
+      "icon": "museum",
+      "title": {
+        "it": "Benvenuto in MIRA",
+        "en": "Welcome to MIRA"
+      },
+      "text": {
+        "it": "Resta aggiornato su mostre, eventi e novità in tempo reale.",
+        "en": "Stay up to date on exhibitions, events and news in real time."
+      }
+    },
+    {
+      "icon": "audioguide",
+      "title": {
+        "it": "L'audioguida in tasca",
+        "en": "The audio guide in your pocket"
+      },
+      "text": {
+        "it": "Ascolta le opere con il numero dell'audioguida, inquadra il QR o tocca la pianta delle sale.",
+        "en": "Listen to the works by audio guide number, scan the QR code or tap the floor plan."
+      }
+    },
+    {
+      "icon": "tickets",
+      "title": {
+        "it": "Biglietti sempre con te",
+        "en": "Tickets always with you"
+      },
+      "text": {
+        "it": "Acquista online, scegli la fascia oraria e mostra all'ingresso un QR per persona, anche offline.",
+        "en": "Buy online, choose your time slot and show one QR per person at the entrance, even offline."
+      }
+    },
+    {
+      "icon": "accessibility",
+      "title": {
+        "it": "Pensata per tutti",
+        "en": "Designed for everyone"
+      },
+      "text": {
+        "it": "Audiodescrizioni, video in LIS, testi facili da leggere e testo più grande: scegli dal Profilo.",
+        "en": "Audio description, sign language videos, easy-to-read texts and larger text: choose in your Profile."
+      }
+    }
+  ],
+  "auth": {
+    "providers": [
+      "google",
+      "apple",
+      "facebook"
+    ],
+    "guest": true
+  },
+  "home": [
+    {
+      "type": "featured_exhibitions",
+      "title": {
+        "it": "Mostre in corso e in arrivo",
+        "en": "Now on and coming soon"
+      }
+    },
+    {
+      "type": "venues",
+      "limit": 5,
+      "title": {
+        "it": "I musei di MIRA",
+        "en": "MIRA museums"
+      }
+    },
+    {
+      "type": "events",
+      "limit": 3
+    },
+    {
+      "type": "news",
+      "limit": 2
+    },
+    {
+      "type": "routes",
+      "title": {
+        "it": "Percorsi nei musei",
+        "en": "Routes in the museums"
+      }
+    },
+    {
+      "type": "itineraries",
+      "title": {
+        "it": "Itinerari in città",
+        "en": "City itineraries"
+      }
+    }
+  ]
+}
